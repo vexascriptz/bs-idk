@@ -163,7 +163,7 @@
       "owner": "You",
       "phase": "now",
       "project": "Studio",
-      "detail": "Claude reports Workshop is not installed. Install the original full V9.1 package if available; otherwise use portable Workshop.",
+      "detail": "Download the full V9.1 archive from the conversation, extract, run INSTALL.cmd, restart Claude Code and confirm /broke-studios SETUP recognizes the skill. The website archive is portable fallback only.",
       "link": "workshop.html",
       "status": "open",
       "priority": "Next",
@@ -442,6 +442,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Workshop installation clarified",
+      "detail": "Full archive recommended; installer and personal skill location verified from supplied package, invocation checked against official Claude Code documentation. Local installation is not yet confirmed."
+    },
     {
       "date": "2026-11-30",
       "title": "Pocket Provinces foundation reset",

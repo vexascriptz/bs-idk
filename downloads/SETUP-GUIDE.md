@@ -2,11 +2,13 @@
 
 The full original V9.1 package is preferred for actual production. The web portable skill contains the exact full master methodology, command router and simple installer; it intentionally omits the original executable helper suite and agents. Keep any existing full installation.
 
-## Install
-1. Extract the portable ZIP and inspect its files. Run INSTALL.cmd on Windows or python install.py. Requires Python 3. The installer refuses to overwrite an existing skill. No external dependencies are downloaded.
-2. Restart Claude Code. Run /broke-studios SETUP and inventory real tools. If you have the full archive, run DOCTOR.cmd for local checks.
-3. Connect Roblox Studio MCP through official current documentation; review permissions. Add Blender integration only when required. Never paste account credentials into prompts.
-4. Paste CLAUDE-START.txt, then use ONBOARD for an existing project or DISCOVER for a new one.
+## Install the full edition (recommended)
+Full edition: extract Broke-Studios-V9.1-Skill.zip, run INSTALL.cmd in the extracted broke-studios folder, and restart Claude Code. It installs into ~/.claude/skills/broke-studios by default and adds critic agents while preserving existing agent files. In the local Claude Code project session, run /broke-studios SETUP. Confirm SKILL.md and the reference folders are accessible, and report diagnostics before starting the Foundation Sprint. The website ZIP is the smaller portable fallback, not the full helper/critic archive. Installation and actual tool capabilities remain unconfirmed.
+
+For the portable fallback, extract its archive and use its supplied INSTALL.cmd or install.py with Python. Do not mix partial files into the full installation. Check the skill folder and restart the local Claude session if the command is missing. Official skills documentation: https://code.claude.com/docs/en/skills
+
+## After installation
+Use /broke-studios SETUP in the Pocket Provinces project. Read the project status and run the Foundation Sprint at pocket-provinces.html#status-report. Review all external tool permissions. No need to paste the complete Fieldbook into each chat; load the installed references as needed.
 
 ## Workflow
 Research → concept → Claudette → capability lab → playable slice → design and visual review → real playtest → release audit. Verify each stage, maintain persistent context, and never scale a failed or unapproved style. The hub generator assembles prompts; it does not itself run Claude or conduct live research.

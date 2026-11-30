@@ -1,5 +1,8 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Workshop installation clarification
+- Added full-edition install steps, official skill docs and next-step link. Preserved the distinction between the full archive and portable fallback. No local install or production task marked complete.
+
 ## 2026-11-30 — Pocket Provinces foundation review
 - Recorded Claude-reported baseline, open issues, updated dependencies and new foundation sprint before art expansion.
 - Deferred paid commerce and added private persistence approval gate. Preserved previous prompt IDs and progress.
