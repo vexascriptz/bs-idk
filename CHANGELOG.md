@@ -1,4 +1,11 @@
-# Broke Studios hub changelog
+# Broke Studios changelog
+
+## 2026-11-30 — Named studio hub
+- Dedicated pages for Scout, Workshop, Fieldbook, Lookbook, Projects, To-do, and Dispatch; Claudette retains its established name.
+- Actual PEAK gameplay reference images linked with source credits; original Pocket Provinces concept and current build labeled separately.
+- Shared studio-register.json holds current and deferred tasks, completed history and approved projects. Assistant maintains it per request; no manual game/prompt creation required.
+- Preserved all 13 Pocket Provinces prompts, prior resource links, commands, complete V9.1 methodology and browser progress keys.
+- Updated persistent AGENTS.md and Dispatch continuity contract.
 
 ## 2026-11-30 — Copy-first workspace
 - Replaced the interactive generator form with the complete, self-contained ChatGPT discovery and Claudette prompt.

@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "updated": "2026-11-30",
+  "projects": [
+    {
+      "id": "pocket",
+      "name": "Pocket Provinces",
+      "status": "In development",
+      "page": "pocket-provinces.html",
+      "image": "assets/concept-target.jpg",
+      "imageLabel": "Original concept mockup — not gameplay",
+      "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
+      "next": "Approve one playable visual slice."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "pp-intent",
+      "title": "Recover and verify Pocket Provinces' approved rules",
+      "project": "Pocket Provinces",
+      "status": "open",
+      "priority": "Next",
+      "detail": "Compare the existing project and original vision. Claude must report actual findings.",
+      "link": "pocket-provinces.html"
+    },
+    {
+      "id": "pp-peak",
+      "title": "Approve the PEAK-style visual benchmark",
+      "project": "Pocket Provinces",
+      "status": "open",
+      "priority": "Next",
+      "detail": "Original ruler, castle, terrain and materials at actual gameplay scale. Needs Claude/Studio evidence.",
+      "link": "peak.html"
+    },
+    {
+      "id": "pp-ui",
+      "title": "Approve redesigned board and interface",
+      "project": "Pocket Provinces",
+      "status": "open",
+      "priority": "Next",
+      "detail": "Design-first UI and responsive screenshots; preserve approved mechanics.",
+      "link": "pocket-provinces.html"
+    },
+    {
+      "id": "pp-slice",
+      "title": "Verify a playable vertical slice",
+      "project": "Pocket Provinces",
+      "status": "open",
+      "priority": "After benchmark",
+      "detail": "Prove claim-to-development, feedback, controls and visual cohesion in Studio.",
+      "link": "pocket-provinces.html"
+    },
+    {
+      "id": "studio-styles",
+      "title": "Build the game-reference art collection",
+      "project": "Studio",
+      "status": "open",
+      "priority": "Ongoing",
+      "detail": "Study games the owner names; add concise style prompts and sourced reference images.",
+      "link": "lookbook.html"
+    },
+    {
+      "id": "studio-hub-verify",
+      "title": "Verify the redesigned hub on desktop and phone",
+      "project": "Studio",
+      "status": "open",
+      "priority": "Next",
+      "detail": "Check navigation, downloads, copy actions, image loading and progress migration on the deployed site.",
+      "link": "index.html"
+    },
+    {
+      "id": "brand-resource",
+      "title": "Plan original free and premium development resources",
+      "project": "Future brand",
+      "status": "later",
+      "priority": "Deferred",
+      "detail": "Develop and test original guides, prompts and skills before monetization; verify licenses and account requirements.",
+      "link": "dispatch.html"
+    },
+    {
+      "id": "brand-community",
+      "title": "Plan Broke Studios Discord and TikTok",
+      "project": "Future brand",
+      "status": "later",
+      "priority": "Deferred",
+      "detail": "Future community and educational content; no account creation requested yet.",
+      "link": "dispatch.html"
+    },
+    {
+      "id": "hub-pages",
+      "title": "Create dedicated named hub pages and task register",
+      "project": "Studio",
+      "status": "done",
+      "priority": "Completed",
+      "detail": "Source committed; deployment and browser verification tracked separately.",
+      "link": "index.html"
+    },
+    {
+      "id": "hub-scout",
+      "title": "Replace the generator form with one complete copyable prompt",
+      "project": "Studio",
+      "status": "done",
+      "priority": "Completed",
+      "detail": "Scout retains the full V9.1 methodology.",
+      "link": "scout.html"
+    },
+    {
+      "id": "hub-handoff",
+      "title": "Preserve research and automatic maintenance instructions",
+      "project": "Studio",
+      "status": "done",
+      "priority": "Completed",
+      "detail": "Dispatch, repository instructions and versioned research retained.",
+      "link": "dispatch.html"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Studio hub reorganized",
+      "detail": "Dedicated pages, named products, shared task register, reference imagery and portable continuity."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "V9.1 production update",
+      "detail": "Core-fun, onboarding, mobile, store and launch evidence added to the retained methodology."
+    }
+  ]
+}
