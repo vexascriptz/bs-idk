@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Reconnect latest build and complete Studio verification, then approve visual benchmark."
+      "next": "First polished visual benchmark; finish outstanding Studio checks alongside it."
     }
   ],
   "tasks": [
@@ -36,7 +36,7 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Send ChatGPT Claude’s actual ruler, castle, terrain and lighting screenshots for a visual critique. Approve only when the direction matches.",
+      "detail": "Approve one original castle/ruler/terrain/prop benchmark and gameplay-scale composition using real before/after renders and critique. Review actual Studio output when import is authorized.",
       "link": "peak.html",
       "owner": "You",
       "phase": "next",
@@ -173,12 +173,12 @@
       "id": "owner-tools",
       "title": "Open latest rebuilt place and reconnect Studio",
       "owner": "You",
-      "phase": "now",
+      "phase": "done",
       "project": "Pocket Provinces",
-      "detail": "Reopen build/PocketProvinces.rbxlx; previous build predates session locking. Reconnect Roblox_Studio via /mcp and tell Claude 'connected'.",
+      "detail": "Owner confirms /mcp and capability commands were run. Claude reports live official Studio control, checksum-verified script push and visual desktop/phone device simulation.",
       "link": "pocket-provinces.html#status-report",
-      "status": "open",
-      "priority": "Next",
+      "status": "done",
+      "priority": "Completed",
       "dependsOn": [
         "owner-workshop"
       ],
@@ -215,16 +215,14 @@
       "id": "claude-art",
       "title": "Create a reference-matched art benchmark",
       "owner": "Claude",
-      "phase": "next",
+      "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Once functional Studio baseline is established, produce a single original PEAK-inspired benchmark with Workshop critics. No art overhaul yet.",
+      "detail": "Start a bounded, original PEAK-inspired reference-fidelity benchmark now in parallel with outstanding core tests; do not import/upload without permission or expand beyond one scene. Use actual game-scale before/after renders and Workshop's independent critics; critic invocation is not yet proven.",
       "link": "pocket-provinces.html#prompt-pocket-03",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
-        "pp-intent",
-        "pp-core-hud",
-        "pp-core-multi"
+        "owner-tools"
       ],
       "action": "Stage 03"
     },
@@ -344,11 +342,11 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Code correction committed per Claude. Verify desktop and phone HUD; diagnose failed sound (asset ID not found in project sources; cause unconfirmed).",
+      "detail": "Claude reports desktop and phone device simulator checks performed visually. Exact clipping/readability acceptance screenshots and sound diagnosis not supplied; collect a concise evidence report before final visual approval.",
       "dependsOn": [
         "owner-tools"
       ],
-      "status": "blocked",
+      "status": "active",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -359,11 +357,11 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "After single-client checks, owner starts two clients in Studio. Verify seats, synchronization, rewards and early leave penalty. No multiplayer run reported yet.",
+      "detail": "Studio now connected; no two-client result supplied. Run two-client test if not already verified; obtain seat/action/phase/reward/leave evidence.",
       "dependsOn": [
         "owner-tools"
       ],
-      "status": "blocked",
+      "status": "open",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -387,11 +385,11 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Session-lock code built, 15 offline failure tests reported passing. Run 33 fake-DataStore checks across nine scenarios in Studio against actual module. Verify lease acquisition/renewal, expiry, stale writes, failed/corrupt loads and leave penalties. Live DataStore test still separate.",
+      "detail": "112 offline tests and 30 Studio checks reported. Earlier plan listed 33 fake-store checks: reconcile planned versus executed and passed/skipped cases, then confirm actual lock acceptance. Live DataStore still separate.",
       "dependsOn": [
         "owner-tools"
       ],
-      "status": "blocked",
+      "status": "active",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -484,10 +482,9 @@
       "status": "open",
       "project": "Pocket Provinces",
       "priority": "Next",
-      "detail": "After Claude completes the initial Studio checks, use Test > Clients and Servers, choose 2, Start, and keep server and both player windows open.",
+      "detail": "Ask Claude whether a real two-client test is still needed. If yes, launch Test > Clients and Servers > 2 and keep windows open.",
       "dependsOn": [
-        "owner-tools",
-        "pp-core-hud"
+        "owner-tools"
       ],
       "link": "pocket-provinces.html#status-report",
       "action": "Project status"
@@ -548,11 +545,11 @@
       "id": "workshop-live-probe",
       "title": "Probe actual Studio capabilities",
       "owner": "Claude",
-      "phase": "now",
-      "status": "open",
-      "priority": "Next",
+      "phase": "done",
+      "status": "done",
+      "priority": "Completed",
       "project": "Studio",
-      "detail": "Reconnect via /mcp; verify place identity, scene enumeration, play, screenshots, capture, supported import/profiling. Distinguish manual multi-client action from MCP. No publishing or asset uploads assumed.",
+      "detail": "Initial live capability inventory reported: Studio control/inspection, script sync, runtime checks, device simulator and timed screenshots tested. Video capture, asset import/upload, profiler and critics remain unverified; separate production checks apply.",
       "link": "workshop.html",
       "dependsOn": [
         "owner-tools"
@@ -563,10 +560,10 @@
       "title": "Review specialized production skills",
       "owner": "Claude",
       "phase": "now",
-      "status": "open",
+      "status": "active",
       "priority": "Next",
       "project": "Studio",
-      "detail": "Run SKILLS and CAPABILITIES, assess source/license/dependencies and actual need. Use Blender background mode; bpy not needed. Obtain permission before installing or running third-party code.",
+      "detail": "Owner confirms SKILLS and CAPABILITIES run. Capability table received; full specialized skill evaluation and third-party review details not supplied. No further generic setup required; review tools only when needed.",
       "link": "workshop.html",
       "dependsOn": []
     },
@@ -626,7 +623,7 @@
       "status": "open",
       "project": "Pocket Provinces",
       "priority": "Next",
-      "detail": "Commit only after real-module fake-store tests pass; review staged changes and keep live persistence verification separate.",
+      "detail": "Reconcile 30 reported Studio checks versus 33 planned and confirm fake-store pass results before checkpointing lock work. No commit for the lock reported.",
       "dependsOn": [
         "pp-core-save"
       ],
@@ -649,6 +646,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Production milestone 01 — visual benchmark",
+      "detail": "Owner confirms CAPABILITIES, SKILLS and /mcp run. Claude reports official Studio control/inspection, checksum-verified script push, Rojo fallback build, 112 offline tests plus 30 Studio checks, desktop/phone device simulator visually checked, Blender tested, timed screenshots tested. Video capture and four independent critics remain untested; asset upload and private publishing need approval. Exact 30 vs 33 check reconciliation, HUD acceptance, sound, two-client and session-lock commit/live DataStore results not supplied. Begin bounded original visual benchmark alongside outstanding functional verification; no full overhaul or bulk assets until approved."
+    },
     {
       "date": "2026-11-30",
       "title": "Session-lock implementation reported",

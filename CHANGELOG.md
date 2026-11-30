@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Start visual benchmark
+- Recorded reported live Studio capabilities and initial runtime checks; no further general setup needed.
+- Added copyable visual milestone, kept 30/33-check reconciliation, multi-client and persistence gates open. No asset upload/publication authorized.
+
 ## 2026-11-30 — Session-lock checkpoint
 - Recorded reported six local commits, 112 passing tests and new session-lock code.
 - Prioritized latest place rebuild, MCP reconnection, fake-store tests and two-client verification. Live persistence and art benchmark remain open.
