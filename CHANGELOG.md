@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Foundation code pass
+- Recorded reported Workshop load, 97 passing tests, 39 clean type checks, code fixes and simulation findings.
+- Updated owner next actions; runtime checks and session locking remain open. No publish approval assumed.
+
 ## 2026-11-30 — Active Claude session
 - Deferred Workshop installation until the current local Claude run finishes; no implementation results inferred.
 

@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Foundation sprint: HUD, multiplayer, persistence and balance; one art benchmark before expansion."
+      "next": "Open rebuilt place and verify HUD/multiplayer; review session locking, then art benchmark."
     }
   ],
   "tasks": [
@@ -20,7 +20,7 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Reconcile the supplied Claude briefing with actual current source, approved rules and checkpoint; do not repeat an already evidenced baseline.",
+      "detail": "Current code baseline reconciled: 96 tests before edits. Approved specification remains missing; recover rules without inventing mechanics. Do not block functional testing on full art specification.",
       "link": "pocket-provinces.html#prompt-pocket-01",
       "owner": "Claude",
       "phase": "now",
@@ -161,39 +161,39 @@
       "id": "owner-workshop",
       "title": "Install or update Workshop",
       "owner": "You",
-      "phase": "now",
+      "phase": "done",
       "project": "Studio",
-      "detail": "Claude is currently working in the local project (owner report). Let the current run finish and save its work before installing or restarting. Then install the full Workshop V9.1 package and verify /broke-studios SETUP.",
+      "detail": "Claude reports full Workshop V9.1 already installed and successfully loaded. Full helper scripts have not been run.",
       "link": "workshop.html",
-      "status": "blocked",
-      "priority": "Next",
+      "status": "done",
+      "priority": "Completed",
       "action": "Install skill"
     },
     {
       "id": "owner-tools",
-      "title": "Open the project and verify Studio tools",
+      "title": "Open the rebuilt Pocket Provinces place in Studio",
       "owner": "You",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Open Roblox Studio and Claude Code in the correct project. Run SETUP and the full package’s DOCTOR.cmd if available. Connect Studio MCP and Blender only as needed; share actual blockers.",
-      "link": "workshop.html#setup-list",
+      "detail": "Open build/PocketProvinces.rbxlx from the local project and enable the MCP plugin. Claude reports Studio was open without a loaded place.",
+      "link": "pocket-provinces.html#status-report",
       "status": "open",
       "priority": "Next",
       "dependsOn": [
         "owner-workshop"
       ],
-      "action": "Setup"
+      "action": "Project status"
     },
     {
       "id": "owner-handoff",
       "title": "Send Claude the updated foundation handoff",
       "owner": "You",
-      "phase": "now",
+      "phase": "done",
       "project": "Pocket Provinces",
-      "detail": "Use the updated project baseline and foundation sprint after Workshop/tool verification. Attach existing visual references for later art study.",
+      "detail": "Claude received the foundation sprint and completed a first code pass; runtime verification remains open.",
       "link": "pocket-provinces.html#prompt-pocket-core",
-      "status": "open",
-      "priority": "Next",
+      "status": "done",
+      "priority": "Completed",
       "dependsOn": [
         "owner-tools"
       ],
@@ -217,7 +217,7 @@
       "owner": "Claude",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Create one original benchmark scene after the functional baseline; do not wait for optional Robux commerce or mass-produce art. Compare actual Studio output with PEAK references.",
+      "detail": "Once functional Studio baseline is established, produce a single original PEAK-inspired benchmark with Workshop critics. No art overhaul yet.",
       "link": "pocket-provinces.html#prompt-pocket-03",
       "status": "open",
       "priority": "After prerequisites",
@@ -342,13 +342,13 @@
       "id": "pp-core-hud",
       "title": "Fix test-blocking HUD and invalid development requests",
       "owner": "Claude",
-      "phase": "next",
+      "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Correct clipping, validate legal development actions and diagnose failed audio. Keep final visual redesign separate.",
+      "detail": "Claude reports HUD scaling fix in code; 97 tests pass and type check is clean. Verify actual desktop/mobile HUD and failed sound in Studio. Do not call visual acceptance passed.",
       "dependsOn": [
-        "pp-intent"
+        "owner-tools"
       ],
-      "status": "open",
+      "status": "blocked",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -357,13 +357,13 @@
       "id": "pp-core-multi",
       "title": "Run real Studio multi-client tests",
       "owner": "Claude",
-      "phase": "next",
+      "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Two clients minimum, simultaneous actions, join/leave, bot seats and one-time rewards. Record actual evidence.",
+      "detail": "Claude reports MCP can only start one-player tests. Owner starts two clients in Studio; verify actual match state, joining/leaving, actions and rewards.",
       "dependsOn": [
-        "pp-core-hud"
+        "owner-tools"
       ],
-      "status": "open",
+      "status": "blocked",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -374,10 +374,8 @@
       "owner": "You",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Review any private publishing/API access request before Claude changes account or experience settings. Do not use production data.",
-      "dependsOn": [
-        "pp-intent"
-      ],
+      "detail": "Separate approval is still required for creating/publishing a private test experience and API access. No publication yet.",
+      "dependsOn": [],
       "status": "open",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
@@ -389,11 +387,8 @@
       "owner": "Claude",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Isolated tests first; actual private save/rejoin and overlapping session tests with owner approval. Mark unavailable live tests blocked.",
-      "dependsOn": [
-        "owner-private-test",
-        "pp-core-multi"
-      ],
+      "detail": "Claude added retry, failed-load save guard and shutdown save. Session lock still absent; review atomic acquisition, renewal, fencing and release, test locally. Live persistence requires separate approved private test.",
+      "dependsOn": [],
       "status": "open",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
@@ -403,14 +398,14 @@
       "id": "pp-core-balance",
       "title": "Compare match pacing and win-threshold experiments",
       "owner": "Claude",
-      "phase": "next",
+      "phase": "done",
       "project": "Pocket Provinces",
-      "detail": "Reproducible bot simulations and actual gameplay observations. Recommend changes; owner approves rule changes.",
+      "detail": "Claude reports 30 seeds per row, 8 configurations. Default 8-player neutral exhaustion 58s, 0/30 threshold wins, mean unspent treasury 2606; 6s claim trial 86s, 0/30 wins. No default changes; human playtesting still needed.",
       "dependsOn": [
         "pp-core-multi"
       ],
-      "status": "open",
-      "priority": "After prerequisites",
+      "status": "done",
+      "priority": "Completed",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
     },
@@ -439,9 +434,96 @@
       "priority": "Completed",
       "detail": "Reviewed supplied report and recorded revised plan; no game tests independently verified.",
       "link": "pocket-provinces.html#status-report"
+    },
+    {
+      "id": "pp-validation-code",
+      "title": "Restrict player-founded developments",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "project": "Pocket Provinces",
+      "priority": "Completed",
+      "detail": "Reported code fix and regression tests: VILLAGE, FARM, MARKET, WATCHTOWER allowed; existing CAPITAL upgrades remain valid; BRIDGE purpose undecided.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
+    },
+    {
+      "id": "pp-save-guard-code",
+      "title": "Protect profiles after failed reads",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "project": "Pocket Provinces",
+      "priority": "Completed",
+      "detail": "Reported three read retries, no-save guard and shutdown saving. Not verified in a live DataStore.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
+    },
+    {
+      "id": "pp-hud-code",
+      "title": "Correct HUD scaling in code",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "project": "Pocket Provinces",
+      "priority": "Completed",
+      "detail": "Reported UIScale/root sizing correction; 39-file type check clean. Runtime and phone usability not yet verified.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
+    },
+    {
+      "id": "owner-multi-start",
+      "title": "Start a two-client Studio test",
+      "owner": "You",
+      "phase": "now",
+      "status": "open",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "detail": "After opening rebuilt place, follow Claude's guidance to launch two test clients. Share results.",
+      "dependsOn": [
+        "owner-tools"
+      ],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
+    },
+    {
+      "id": "owner-commit-lock",
+      "title": "Decide on local checkpoint and session-lock work",
+      "owner": "You",
+      "phase": "now",
+      "status": "open",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "detail": "Review the suggested Claude message. Approve local commit and lock implementation if desired; keep public/private publishing separate.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
+    },
+    {
+      "id": "pp-balance-human",
+      "title": "Trial expansion timing with players",
+      "owner": "Claude",
+      "phase": "next",
+      "status": "open",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "detail": "Compare 3s default vs separate 6s claim trial, measure first meaningful actions and pacing. Do not change default without approval. Treasury purpose and win condition remain design questions.",
+      "dependsOn": [
+        "pp-core-multi"
+      ],
+      "link": "pocket-provinces.html#status-report",
+      "action": "Project status"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Foundation code pass reported",
+      "detail": "Claude report: full Workshop loaded; baseline 96 tests, now 97/97, clean Luau checks across 39 files. Development founding validation, HUD scaling and failed-load save protection changed in code; uncommitted. Studio has no place loaded. Rebuilt build/PocketProvinces.rbxlx. Multi-client, live persistence, sound and visual verification remain open. Session lock absent. Bot balance matrix completed: 30 seeds per row, baseline neutral exhaustion 58s, 6s claim trial 86s; default 8-player threshold wins 0/30, 40% threshold 3/30. No balance values changed. Next: load rebuilt place, run Studio checks, review local commit and lock proposal, private persistence only after separate approval, then art benchmark. Reported results, not independently verified."
+    },
     {
       "date": "2026-11-30",
       "title": "Workshop installation deferred until Claude finishes",

@@ -56,3 +56,7 @@ Full edition: extract Broke-Studios-V9.1-Skill.zip, run INSTALL.cmd in the extra
 
 ## Current session checkpoint
 The owner reports Claude is actively working. Do not interrupt the current run to install Workshop. After it finishes, capture the result and checkpoint, inspect any changes, install the full Workshop, restart Claude, verify SETUP and adapt the Foundation Sprint to the latest evidence. No current-run completion or new game results have been confirmed.
+
+## Foundation sprint checkpoint — latest
+Claude report: full Workshop loaded; baseline 96 tests, now 97/97, clean Luau checks across 39 files. Development founding validation, HUD scaling and failed-load save protection changed in code; uncommitted. Studio has no place loaded. Rebuilt build/PocketProvinces.rbxlx. Multi-client, live persistence, sound and visual verification remain open. Session lock absent. Bot balance matrix completed: 30 seeds per row, baseline neutral exhaustion 58s, 6s claim trial 86s; default 8-player threshold wins 0/30, 40% threshold 3/30. No balance values changed. Next: load rebuilt place, run Studio checks, review local commit and lock proposal, private persistence only after separate approval, then art benchmark. Reported results, not independently verified.
+Owner has received a proposed approval message, not yet confirmed as sent. Do not treat any commit, session-lock implementation or publishing approval as completed. Do not expose private paths or raw session logs.
