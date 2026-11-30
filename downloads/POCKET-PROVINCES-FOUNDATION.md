@@ -1,0 +1,27 @@
+# Pocket Provinces — reported baseline and revised production order
+Updated 2026-11-30 from the developer's supplied Claude briefing. This is a report, not independent verification. Private filesystem details omitted.
+
+## Reported baseline
+Competitive real-time territory strategy, 8/16/24 seats filled by bots as needed. Players use influence and treasury to claim, contest and develop generated provinces. Approximate phase lengths: 15 seconds, 30 seconds protected expansion, 8 minutes competition, 2 minutes final (10:45 total). Territory threshold or leading at time expiry wins. XP, levels, ratings and Crowns; cosmetic castles, flags and themes.
+Rojo + Python place-file builder; shared Lua rules, server authority, DataStore profile layer and client-generated board/HUD. Historical suite: 94 tests. One preliminary Blender castle, remaining art mainly Parts. Reported clean checkpoint 09e900b (startup and shop fixes). Single player + seven bots reportedly completed full match/rematch, basic actions, invalid-request rejection, XP/Crowns and one Crown-funded castle purchase/equip.
+Untested: multiple clients/humans, mid-match joins, intentional leave penalties, persistent saves, phone controls. Profile session lock absent. Robux commerce not implemented. Known issues: clipped scoreboard/action bar, possible invalid CAPITAL/BRIDGE development requests, failed sound asset. Simulations reportedly end nearly always on timer, neutral land consumed around 55 seconds and treasury left after development caps. Win threshold undecided.
+Claude reported the visual overhaul never started; Workshop not installed as of that report. Current tools still need verification. No new implementation or test result verified by ChatGPT.
+
+## Agreed revised recommendation (pending owner/Claude execution)
+Install/verify Workshop, reconcile project intent and tool capabilities, then foundation sprint: functional HUD, validation, actual multi-client testing, safe persistence/session locking in separate private test experience with explicit owner permission, targeted balance experiments. Start a bounded visual benchmark after intent and functional baseline are understood; do not wait for optional commerce, do not expand assets until approved. Final board/camera and UI design → playable vertical slice → expand and playtest → release QA. Defer Robux until the game is enjoyable, reliable and approved; no public publishing or spending without separate approval.
+Use official Roblox references for testing and data stores: see foundation sprint.
+
+# Pocket Provinces — Foundation sprint
+Read the Workshop V9.1 methodology and the project checkpoint. Inspect current repository and saved design decisions; preserve Rojo as the source of truth where applicable. Reconcile the latest reported state at commit 09e900b with actual current source. Reported single-player-plus-bots play works; 94 tests are historical, not a fresh result. The PEAK overhaul has not started. First checkpoint and rerun existing tests, verify Studio and Blender capabilities; do not reinstall or rewrite working systems unnecessarily.
+
+1. Fix the broken HUD enough to test: scoreboard and action bar must fit desktop and mobile emulation. This is a functional layout fix, not the final UI. Verify all basic actions remain reachable. Review the allowed development types and prevent unintended CAPITAL/BRIDGE requests on the server according to the approved rules. Diagnose the failed sound asset; do not invent an asset ID.
+2. Run actual Studio server + two client tests, then more clients where feasible. Test simultaneous claim/contest/develop requests, bot seat replacement, join/leave policy, phase synchronization, rating consequences and one-time match rewards. Distinguish simulated clients from independent human playtests. Record evidence and actual failures; fix and retest. 
+3. Review ProfileStore concurrency and add or validate a session-lock lifecycle, safe saves, retry/failure behavior, and duplicate-reward protection. Use a separate private test experience and separate data from production only after the owner approves any publishing/settings changes. Studio API access must not point at live player data. Test save/rejoin, currency/equipment persistence, overlapping sessions and failure handling. If private test access is unavailable, run isolated tests and mark live persistence blocked. No public launch, spending, paid purchases or Robux implementation in this sprint.
+4. Run reproducible balance experiments on current rules for win thresholds, early land claim rate, contest opportunities and unspent treasury. Compare multiple seeds and seat counts; report tradeoffs and recommend a narrow change. Bots are not human evidence. Do not change approved balance without review.
+5. Stop before bulk visual work. Deliver concise results: current commit, changed files, test counts, Studio screenshots, evidence for each gate, unresolved blockers and recommended balance settings. Do not claim a test was performed if it was not. The next milestone is a single original PEAK-inspired art benchmark in parallel with bounded core fixes, followed by board/UI design and a playable vertical slice. Preserve existing functional systems and project identity.
+
+Official references:
+https://create.roblox.com/docs/studio/testing-modes
+https://create.roblox.com/docs/cloud-services/data-stores
+https://create.roblox.com/docs/cloud-services/data-stores/player-data-purchasing
+https://create.roblox.com/docs/scripting/security/client-server-boundary

@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Pocket Provinces foundation review
+- Recorded Claude-reported baseline, open issues, updated dependencies and new foundation sprint before art expansion.
+- Deferred paid commerce and added private persistence approval gate. Preserved previous prompt IDs and progress.
+
 ## 2026-11-30 — App-style navigation and Claude start
 - Persistent sidebar with descriptive labels and mobile menu.
 - One-place Claude onboarding: installer, starter, three references, stage 01.

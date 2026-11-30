@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Approve one playable visual slice."
+      "next": "Foundation sprint: HUD, multiplayer, persistence and balance; one art benchmark before expansion."
     }
   ],
   "tasks": [
@@ -20,7 +20,7 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Run project prompt 01 after setup. Inspect the actual repository and approved rules; report discrepancies and establish a baseline.",
+      "detail": "Reconcile the supplied Claude briefing with actual current source, approved rules and checkpoint; do not repeat an already evidenced baseline.",
       "link": "pocket-provinces.html#prompt-pocket-01",
       "owner": "Claude",
       "phase": "now",
@@ -64,13 +64,16 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "After benchmark",
-      "detail": "Demonstrate claim-to-development with the approved art and UI. Capture gameplay and report runtime evidence.",
+      "detail": "Prove approved art, UI and gameplay with multiplayer and persistence evidence; report unresolved blockers before expansion.",
       "link": "pocket-provinces.html#prompt-pocket-06",
       "owner": "Claude",
       "phase": "next",
       "dependsOn": [
         "pp-peak",
-        "pp-ui"
+        "pp-ui",
+        "pp-core-multi",
+        "pp-core-save",
+        "pp-core-balance"
       ],
       "action": "Stage 06"
     },
@@ -160,7 +163,7 @@
       "owner": "You",
       "phase": "now",
       "project": "Studio",
-      "detail": "Use the original full V9.1 archive if you have it. The website's portable edition is a smaller fallback. Preserve any working installation.",
+      "detail": "Claude reports Workshop is not installed. Install the original full V9.1 package if available; otherwise use portable Workshop.",
       "link": "workshop.html",
       "status": "open",
       "priority": "Next",
@@ -183,18 +186,18 @@
     },
     {
       "id": "owner-handoff",
-      "title": "Give Claude the Pocket Provinces handoff",
+      "title": "Send Claude the updated foundation handoff",
       "owner": "You",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Send the Workshop starter, full Fieldbook if Claude lacks it, then the first project prompt. Attach the original concept and current screenshots; keep the game-specific packet separate.",
-      "link": "pocket-provinces.html#prompt-pocket-01",
+      "detail": "Use the updated project baseline and foundation sprint after Workshop/tool verification. Attach existing visual references for later art study.",
+      "link": "pocket-provinces.html#prompt-pocket-core",
       "status": "open",
       "priority": "Next",
       "dependsOn": [
         "owner-tools"
       ],
-      "action": "First prompt"
+      "action": "Copy plan"
     },
     {
       "id": "owner-style",
@@ -214,12 +217,14 @@
       "owner": "Claude",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Use project stages 02–03: actual source references, one original asset/scene benchmark, comparable views and Studio screenshots. Do not mass-produce before approval.",
+      "detail": "Create one original benchmark scene after the functional baseline; do not wait for optional Robux commerce or mass-produce art. Compare actual Studio output with PEAK references.",
       "link": "pocket-provinces.html#prompt-pocket-03",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
-        "pp-intent"
+        "pp-intent",
+        "pp-core-hud",
+        "pp-core-multi"
       ],
       "action": "Stage 03"
     },
@@ -229,11 +234,12 @@
       "owner": "Claude",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Use stages 04–05; fix camera and terrain composition, produce desktop/mobile mockups and implement only the agreed direction.",
+      "detail": "Design final board and HUD with responsive mockups after test-blocking clipping is fixed.",
       "link": "pocket-provinces.html#prompt-pocket-04",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
+        "pp-core-hud",
         "pp-intent"
       ],
       "action": "Stage 04"
@@ -331,9 +337,116 @@
       "priority": "Completed",
       "detail": "Sidebar, ready-task view, direct prompt links and copy-first onboarding source committed. Live browser validation remains open.",
       "link": "index.html"
+    },
+    {
+      "id": "pp-core-hud",
+      "title": "Fix test-blocking HUD and invalid development requests",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Correct clipping, validate legal development actions and diagnose failed audio. Keep final visual redesign separate.",
+      "dependsOn": [
+        "pp-intent"
+      ],
+      "status": "open",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "pp-core-multi",
+      "title": "Run real Studio multi-client tests",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Two clients minimum, simultaneous actions, join/leave, bot seats and one-time rewards. Record actual evidence.",
+      "dependsOn": [
+        "pp-core-hud"
+      ],
+      "status": "open",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "owner-private-test",
+      "title": "Approve a separate private persistence test if needed",
+      "owner": "You",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Review any private publishing/API access request before Claude changes account or experience settings. Do not use production data.",
+      "dependsOn": [
+        "pp-intent"
+      ],
+      "status": "open",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "pp-core-save",
+      "title": "Verify safe profile persistence and session locking",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Isolated tests first; actual private save/rejoin and overlapping session tests with owner approval. Mark unavailable live tests blocked.",
+      "dependsOn": [
+        "owner-private-test",
+        "pp-core-multi"
+      ],
+      "status": "open",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "pp-core-balance",
+      "title": "Compare match pacing and win-threshold experiments",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Reproducible bot simulations and actual gameplay observations. Recommend changes; owner approves rule changes.",
+      "dependsOn": [
+        "pp-core-multi"
+      ],
+      "status": "open",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "pp-commerce",
+      "title": "Consider optional Robux cosmetics after release readiness",
+      "owner": "Studio",
+      "phase": "later",
+      "project": "Pocket Provinces",
+      "detail": "Defer paid commerce until core, art and playtest evidence are sound. No purchase setup or spending without separate approval.",
+      "dependsOn": [
+        "claude-release"
+      ],
+      "status": "later",
+      "priority": "After prerequisites",
+      "link": "pocket-provinces.html#prompt-pocket-core",
+      "action": "Foundation plan"
+    },
+    {
+      "id": "pp-brief-review",
+      "title": "Review Claude baseline and update production plan",
+      "owner": "ChatGPT",
+      "phase": "done",
+      "status": "done",
+      "project": "Pocket Provinces",
+      "priority": "Completed",
+      "detail": "Reviewed supplied report and recorded revised plan; no game tests independently verified.",
+      "link": "pocket-provinces.html#status-report"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Pocket Provinces foundation reset",
+      "detail": "Claude reports working solo/bot matches but untested multiplayer, persistence and phones; Workshop not installed. Added a foundation sprint and deferred Robux commerce."
+    },
     {
       "date": "2026-11-30",
       "title": "Simpler workspace navigation",

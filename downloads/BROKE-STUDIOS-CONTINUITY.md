@@ -35,3 +35,18 @@ The studio register now separates owner (`You`), Claude, ChatGPT and shared Stud
 
 ## Immediate Claude handoff / navigation revision
 Overview now contains the direct three-step Pocket Provinces onboarding sequence: install Workshop, verify capabilities with the Claude starter, attach concept/current gameplay/current results images, then run stage 01. Do not send all 13 prompts simultaneously. Navigation uses a persistent desktop sidebar and mobile menu, with clear action labels. The next owner setup tasks remain open until confirmed. Live browser testing is still outstanding.
+
+## Latest Pocket Provinces baseline and revised sequence
+# Pocket Provinces — reported baseline and revised production order
+Updated 2026-11-30 from the developer's supplied Claude briefing. This is a report, not independent verification. Private filesystem details omitted.
+
+## Reported baseline
+Competitive real-time territory strategy, 8/16/24 seats filled by bots as needed. Players use influence and treasury to claim, contest and develop generated provinces. Approximate phase lengths: 15 seconds, 30 seconds protected expansion, 8 minutes competition, 2 minutes final (10:45 total). Territory threshold or leading at time expiry wins. XP, levels, ratings and Crowns; cosmetic castles, flags and themes.
+Rojo + Python place-file builder; shared Lua rules, server authority, DataStore profile layer and client-generated board/HUD. Historical suite: 94 tests. One preliminary Blender castle, remaining art mainly Parts. Reported clean checkpoint 09e900b (startup and shop fixes). Single player + seven bots reportedly completed full match/rematch, basic actions, invalid-request rejection, XP/Crowns and one Crown-funded castle purchase/equip.
+Untested: multiple clients/humans, mid-match joins, intentional leave penalties, persistent saves, phone controls. Profile session lock absent. Robux commerce not implemented. Known issues: clipped scoreboard/action bar, possible invalid CAPITAL/BRIDGE development requests, failed sound asset. Simulations reportedly end nearly always on timer, neutral land consumed around 55 seconds and treasury left after development caps. Win threshold undecided.
+Claude reported the visual overhaul never started; Workshop not installed as of that report. Current tools still need verification. No new implementation or test result verified by ChatGPT.
+
+## Agreed revised recommendation (pending owner/Claude execution)
+Install/verify Workshop, reconcile project intent and tool capabilities, then foundation sprint: functional HUD, validation, actual multi-client testing, safe persistence/session locking in separate private test experience with explicit owner permission, targeted balance experiments. Start a bounded visual benchmark after intent and functional baseline are understood; do not wait for optional commerce, do not expand assets until approved. Final board/camera and UI design → playable vertical slice → expand and playtest → release QA. Defer Robux until the game is enjoyable, reliable and approved; no public publishing or spending without separate approval.
+Use official Roblox references for testing and data stores: see foundation sprint.
+Full project-specific plan: downloads/POCKET-PROVINCES-FOUNDATION.md. Preserve stable prompt IDs; new foundation stage pocket:core sits between stage 02 and 03. Workshop installation remains unconfirmed; no production tasks were marked done from the report alone.
