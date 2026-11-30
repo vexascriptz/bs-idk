@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Open rebuilt place and verify HUD/multiplayer; review session locking, then art benchmark."
+      "next": "Reconnect Studio, prove capabilities and finish functional tests, then benchmark art."
     }
   ],
   "tasks": [
@@ -171,11 +171,11 @@
     },
     {
       "id": "owner-tools",
-      "title": "Open the rebuilt Pocket Provinces place in Studio",
+      "title": "Reconnect Studio and open the rebuilt game",
       "owner": "You",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Open build/PocketProvinces.rbxlx from the local project and enable the MCP plugin. Claude reports Studio was open without a loaded place.",
+      "detail": "User-wide MCP launcher reportedly fixed and connection reported by claude mcp get; current session still needs /mcp and actual place loaded. Probe tools before treating runtime capabilities as available.",
       "link": "pocket-provinces.html#status-report",
       "status": "open",
       "priority": "Next",
@@ -516,9 +516,100 @@
       ],
       "link": "pocket-provinces.html#status-report",
       "action": "Project status"
+    },
+    {
+      "id": "workshop-setup-report",
+      "title": "Verify local production environment",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "priority": "Completed",
+      "project": "Studio",
+      "detail": "Reported: Workshop loaded, 97 tests, 39-file clean check, Blender background model/export/render benchmark, Rojo build successful, FFmpeg installed/version checked. Studio live probes separate.",
+      "link": "workshop.html",
+      "dependsOn": []
+    },
+    {
+      "id": "workshop-mcp-config",
+      "title": "Repair user-wide Studio launcher",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "priority": "Completed",
+      "project": "Studio",
+      "detail": "Latest tool table reports approved user-scope fix and Connected status, with backup. Earlier diagnosis in same report is stale or contradictory; live tool session still requires verification.",
+      "link": "workshop.html",
+      "dependsOn": []
+    },
+    {
+      "id": "workshop-live-probe",
+      "title": "Probe actual Studio capabilities",
+      "owner": "Claude",
+      "phase": "now",
+      "status": "open",
+      "priority": "Next",
+      "project": "Studio",
+      "detail": "Reconnect via /mcp; verify place identity, scene enumeration, play, screenshots, capture, supported import/profiling. Distinguish manual multi-client action from MCP. No publishing or asset uploads assumed.",
+      "link": "workshop.html",
+      "dependsOn": [
+        "owner-tools"
+      ]
+    },
+    {
+      "id": "workshop-specialized-review",
+      "title": "Review specialized production skills",
+      "owner": "Claude",
+      "phase": "now",
+      "status": "open",
+      "priority": "Next",
+      "project": "Studio",
+      "detail": "Run SKILLS and CAPABILITIES, assess source/license/dependencies and actual need. Use Blender background mode; bpy not needed. Obtain permission before installing or running third-party code.",
+      "link": "workshop.html",
+      "dependsOn": []
+    },
+    {
+      "id": "workshop-evidence-hygiene",
+      "title": "Separate durable project evidence from generated files",
+      "owner": "Claude",
+      "phase": "now",
+      "status": "open",
+      "priority": "Next",
+      "project": "Studio",
+      "detail": "Keep research, decisions, manifests and selected evidence; selectively ignore generated caches/renders and temporary outputs. Review staged files before committing; never ignore all project memory or expose private files.",
+      "link": "workshop.html",
+      "dependsOn": []
+    },
+    {
+      "id": "pp-competitive-brief",
+      "title": "Research territory-game competitors and visual references",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "priority": "Completed",
+      "project": "Pocket Provinces",
+      "detail": "Claude reports a 22-finding brief and reusable studio note saved locally. Research summary received; full source documents have not been provided or independently checked. Tracker metrics fluctuate, several interviews unavailable.",
+      "link": "pocket-provinces.html#competitive-research",
+      "dependsOn": []
+    },
+    {
+      "id": "pp-research-ingest",
+      "title": "Review full competitive brief and reusable notes",
+      "owner": "ChatGPT",
+      "phase": "next",
+      "status": "open",
+      "priority": "Next",
+      "project": "Pocket Provinces",
+      "detail": "Obtain actual two Markdown files from Claude; verify claims and convert validated reusable lessons into Fieldbook/Lookbook. Do not invent complete research from the summary.",
+      "link": "pocket-provinces.html#competitive-research",
+      "dependsOn": []
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Toolchain setup and competitor research reported",
+      "detail": "Claude SETUP report: Workshop V9.1 loaded; 97 tests pass and Luau checks clean across 39 files. Blender 5.3.0 background modeling, glTF export and render benchmark reportedly succeeded; sample lantern only proves pipeline, not quality. Rojo 7.7.1 pinned and real build succeeded; FFmpeg 9.1 installed and version checked. External bpy not installed or required. Lune/Selene/StyLua shims not runtime-tested. Latest table reports user-wide Studio MCP launcher fixed and Connected; older diagnosis in the same report contradicts this, and the session still needs /mcp and live probes. No Studio screenshot, play, multiplayer, import, profiler or persistence evidence yet. No new publish, commit or session-lock completion reported. Selectively ignore disposable generated outputs; preserve decisions and selected evidence. Claude reports saving 22 competitive findings in research/competitive-brief-2026-11-30.md and a separate reusable note named territory-strategy-and-presentation.md locally. Competitors studied include Territorial.io, Polytopia, OpenFront, RoWorld, Pixel Conquest, Conquer the Galaxy and The Conquerors 3; presentation references include PEAK, Tiny Glade, Bad North and Dorfromantik. Working hypotheses: distinguish from flat-map competitors with a readable tactile 3D board, rewarding building feedback, bounded matches, fair cosmetics, early meaningful goal and fair starts. Tracker session estimates are uncertain; do not treat them as precise retention measures. Mid-match entry could undermine fairness, so test a waiting/spectator or bot replacement policy before changing rated matches. No verified revenue data reported. Some primary interviews could not be loaded. Full research documents and sources not received by ChatGPT; no independent validation, no claims of market exclusivity."
+    },
     {
       "date": "2026-11-30",
       "title": "Foundation code pass reported",

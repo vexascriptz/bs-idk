@@ -1,5 +1,10 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Toolchain and research update
+- Recorded reported successful Blender benchmark, Rojo build, FFmpeg installation and MCP configuration repair; live Studio probes still pending.
+- Logged competitive research summary and separate task for full source review. No balance or gameplay changes approved.
+- Added specialized-skill review and evidence hygiene tasks.
+
 ## 2026-11-30 — Foundation code pass
 - Recorded reported Workshop load, 97 passing tests, 39 clean type checks, code fixes and simulation findings.
 - Updated owner next actions; runtime checks and session locking remain open. No publish approval assumed.
