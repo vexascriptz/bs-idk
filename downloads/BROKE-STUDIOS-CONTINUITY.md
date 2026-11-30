@@ -1,0 +1,22 @@
+# Broke Studios — continuity checkpoint
+Updated 2026-11-30.
+
+## Studio
+Broke Studios is a genre-independent Roblox studio. Brand: cheerful raccoon in cardboard box, warm cream, tan, cocoa-brown rounded lettering. Tagline: Good games. Bad budget. ChatGPT handles creative direction, research, original concepts, prompts, style and UI feedback; Claude Code builds and tests the games.
+
+## General methodology
+V9.1 (formerly BLACKLABEL) is current. Retain Discovery, Own, Remix, Claudette, style library, capability labs, reference fidelity, design-first menu-board UI, independent critics, reusable kits, actual playtesting, launch checks and fair optional purchases. Extend previous research, do not replace or forget it. Inspect actual runtime evidence, never claim screenshots, code tests or AI simulations prove quality. Review tools, licenses and scripts before installation. Avoid unnecessary paid APIs.
+
+## Pocket Provinces
+Separate project-specific 13-stage desk. Original direction: living miniature kingdom, close PEAK-inspired visual principles with original assets, Tiny Glade architecture, Bad North camera, Dorfromantik connected terrain, Territorial.io readable ownership. Existing screenshots showed distant board, noisy grass, disconnected tiles, generic UI and possible clipping. One approved vertical slice before scaling. Actual project rules override mockup details. Claude implements the game. Completion/deletion progress is browser-local and exportable, not stored in this file.
+
+## Hub
+https://github.com/vexascriptz/bs-idk
+Expected Pages URL after enablement: https://vexascriptz.github.io/bs-idk/
+The web portable skill includes the complete master, router, setup, and resources, but not the original full V9.1 archive's executable helpers, critic files and other modules. Keep the original full ZIP for production. Preserve the current prompt desk and browser storage key.
+
+## Future roadmap — not launched
+Build a Broke Studios development resource brand: free resources and original premium guides, prompt packs, skills and production kits, plus a Discord community and TikTok developer content. Focus on making resources useful and tested first. Follow licensing and age/account/payment requirements, including guardian involvement as appropriate. No storefront, payment account or social accounts were created.
+
+## When a chat becomes too long
+Save this checkpoint, newest master/full skill and project progress backup. Attach to a new chat and say: Continue Broke Studios from the attached continuity checkpoint and latest master prompt. Inspect current project files and GitHub state before editing. Preserve prior research, maintain separate general and project-specific knowledge, and do not invent missing details.
