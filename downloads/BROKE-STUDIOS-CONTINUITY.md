@@ -20,3 +20,6 @@ Build a Broke Studios development resource brand: free resources and original pr
 
 ## When a chat becomes too long
 Save this checkpoint, newest master/full skill and project progress backup. Attach to a new chat and say: Continue Broke Studios from the attached continuity checkpoint and latest master prompt. Inspect current project files and GitHub state before editing. Preserve prior research, maintain separate general and project-specific knowledge, and do not invent missing details.
+
+## Workspace update
+The homepage is now the universal Broke Studios workspace. Built-in collections: Studio setup, Production prompts, Pocket Provinces, Guides & downloads, Claude commands, Art styles, Research & tools. Create a game with optional copies of the standard workflow; add/edit custom prompts; save generator output to a project; mark, soft-delete and restore items. Progress is saved in browser local storage `broke-studio-workspace-v1`; the previous `broke-pocket-v9-checklist` is migrated and synchronized for compatibility. Export the complete workspace JSON when moving devices or continuing a conversation. Custom projects and their prompts are local only; never upload private workspace backups to the public GitHub repository.
