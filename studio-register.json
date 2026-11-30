@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Reconnect Studio, prove capabilities and finish functional tests, then benchmark art."
+      "next": "Reconnect latest build and complete Studio verification, then approve visual benchmark."
     }
   ],
   "tasks": [
@@ -171,11 +171,11 @@
     },
     {
       "id": "owner-tools",
-      "title": "Reconnect Studio and open the rebuilt game",
+      "title": "Open latest rebuilt place and reconnect Studio",
       "owner": "You",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "User-wide MCP launcher reportedly fixed and connection reported by claude mcp get; current session still needs /mcp and actual place loaded. Probe tools before treating runtime capabilities as available.",
+      "detail": "Reopen build/PocketProvinces.rbxlx; previous build predates session locking. Reconnect Roblox_Studio via /mcp and tell Claude 'connected'.",
       "link": "pocket-provinces.html#status-report",
       "status": "open",
       "priority": "Next",
@@ -344,7 +344,7 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Claude reports HUD scaling fix in code; 97 tests pass and type check is clean. Verify actual desktop/mobile HUD and failed sound in Studio. Do not call visual acceptance passed.",
+      "detail": "Code correction committed per Claude. Verify desktop and phone HUD; diagnose failed sound (asset ID not found in project sources; cause unconfirmed).",
       "dependsOn": [
         "owner-tools"
       ],
@@ -359,7 +359,7 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Claude reports MCP can only start one-player tests. Owner starts two clients in Studio; verify actual match state, joining/leaving, actions and rewards.",
+      "detail": "After single-client checks, owner starts two clients in Studio. Verify seats, synchronization, rewards and early leave penalty. No multiplayer run reported yet.",
       "dependsOn": [
         "owner-tools"
       ],
@@ -385,11 +385,13 @@
       "id": "pp-core-save",
       "title": "Verify safe profile persistence and session locking",
       "owner": "Claude",
-      "phase": "next",
+      "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Claude added retry, failed-load save guard and shutdown save. Session lock still absent; review atomic acquisition, renewal, fencing and release, test locally. Live persistence requires separate approved private test.",
-      "dependsOn": [],
-      "status": "open",
+      "detail": "Session-lock code built, 15 offline failure tests reported passing. Run 33 fake-DataStore checks across nine scenarios in Studio against actual module. Verify lease acquisition/renewal, expiry, stale writes, failed/corrupt loads and leave penalties. Live DataStore test still separate.",
+      "dependsOn": [
+        "owner-tools"
+      ],
+      "status": "blocked",
       "priority": "After prerequisites",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "action": "Foundation plan"
@@ -482,9 +484,10 @@
       "status": "open",
       "project": "Pocket Provinces",
       "priority": "Next",
-      "detail": "After opening rebuilt place, follow Claude's guidance to launch two test clients. Share results.",
+      "detail": "After Claude completes the initial Studio checks, use Test > Clients and Servers, choose 2, Start, and keep server and both player windows open.",
       "dependsOn": [
-        "owner-tools"
+        "owner-tools",
+        "pp-core-hud"
       ],
       "link": "pocket-provinces.html#status-report",
       "action": "Project status"
@@ -493,11 +496,11 @@
       "id": "owner-commit-lock",
       "title": "Decide on local checkpoint and session-lock work",
       "owner": "You",
-      "phase": "now",
-      "status": "open",
+      "phase": "done",
+      "status": "done",
       "project": "Pocket Provinces",
-      "priority": "Next",
-      "detail": "Review the suggested Claude message. Approve local commit and lock implementation if desired; keep public/private publishing separate.",
+      "priority": "Completed",
+      "detail": "Claude reports six local commits for earlier fixes and session-lock implementation underway/completed in code. Session-lock commit remains pending runtime tests.",
       "dependsOn": [],
       "link": "pocket-provinces.html#status-report",
       "action": "Project status"
@@ -510,7 +513,7 @@
       "status": "open",
       "project": "Pocket Provinces",
       "priority": "Next",
-      "detail": "Compare 3s default vs separate 6s claim trial, measure first meaningful actions and pacing. Do not change default without approval. Treasury purpose and win condition remain design questions.",
+      "detail": "Claude plans isolated 6-second claim trial in Studio; default remains 3 seconds. Compare actual player pacing and first meaningful decisions; no permanent balance changes authorized.",
       "dependsOn": [
         "pp-core-multi"
       ],
@@ -602,9 +605,55 @@
       "detail": "Obtain actual two Markdown files from Claude; verify claims and convert validated reusable lessons into Fieldbook/Lookbook. Do not invent complete research from the summary.",
       "link": "pocket-provinces.html#competitive-research",
       "dependsOn": []
+    },
+    {
+      "id": "pp-lock-code",
+      "title": "Implement session locking and offline regression tests",
+      "owner": "Claude",
+      "phase": "done",
+      "status": "done",
+      "project": "Pocket Provinces",
+      "priority": "Completed",
+      "detail": "Reported 112 passing tests total, including 15 new offline lock tests. UpdateAsync, 3-minute expiry, 60-second renewal, stale-write rejection, failed-load protection and leave handling. Not committed or Studio-verified.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#status-report"
+    },
+    {
+      "id": "pp-lock-commit",
+      "title": "Review and checkpoint session-lock changes",
+      "owner": "Claude",
+      "phase": "next",
+      "status": "open",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "detail": "Commit only after real-module fake-store tests pass; review staged changes and keep live persistence verification separate.",
+      "dependsOn": [
+        "pp-core-save"
+      ],
+      "link": "pocket-provinces.html#status-report"
+    },
+    {
+      "id": "pp-live-persistence",
+      "title": "Verify persistence against isolated private DataStore",
+      "owner": "Claude",
+      "phase": "next",
+      "status": "open",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "detail": "Separate private experience and API access require owner approval. Fake-store checks do not prove live service behavior.",
+      "dependsOn": [
+        "pp-core-save",
+        "owner-private-test"
+      ],
+      "link": "pocket-provinces.html#status-report"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Session-lock implementation reported",
+      "detail": "Claude reports six local commits for prior fixes, research, tooling and Rojo; session-lock implementation remains uncommitted pending Studio test. 112 automated tests pass (15 new offline lock tests), type check clean, rebuilt place available. Real ProfileStore Studio harness contains 33 checks over nine simulated failure scenarios; not yet run. Reported lock design uses UpdateAsync, three-minute expiry, 60-second renewal, stale-write rejection, failed-load protection and leave-penalty handling. Runtime correctness remains unverified. Sound asset not found in project sources; root cause unknown. Next owner action: reopen rebuilt place, reconnect via /mcp, tell Claude connected; single-client tests first, then two-client test. Default claim time stays three seconds; isolated six-second trial only. No publishing approved."
+    },
     {
       "date": "2026-11-30",
       "title": "Toolchain setup and competitor research reported",

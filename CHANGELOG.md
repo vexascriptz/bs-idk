@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Session-lock checkpoint
+- Recorded reported six local commits, 112 passing tests and new session-lock code.
+- Prioritized latest place rebuild, MCP reconnection, fake-store tests and two-client verification. Live persistence and art benchmark remain open.
+
 ## 2026-11-30 — Toolchain and research update
 - Recorded reported successful Blender benchmark, Rojo build, FFmpeg installation and MCP configuration repair; live Studio probes still pending.
 - Logged competitive research summary and separate task for full source review. No balance or gameplay changes approved.
