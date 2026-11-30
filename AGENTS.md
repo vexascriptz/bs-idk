@@ -1,0 +1,10 @@
+# Broke Studios — hub maintenance contract
+
+This is the public studio workspace and knowledge tracker. The owner asked ChatGPT to update it whenever Broke Studios work changes, so they do not need to manually keep track of project decisions and resources.
+
+- On each **Broke Studios** work request, if a meaningful new decision, prompt, project, guide, resource, art style, skill or deliverable results, update the relevant public-safe collection and CHANGELOG.md in the same turn when repository access is available. Check the current branch and preserve existing entries and stable IDs. If the update is blocked, state that explicitly and provide a portable handoff. Do not promise background work or automatic synchronization across unrelated chats.
+- ChatGPT handles research, ideas, prompts, art direction, UX, critique and hub maintenance. Claude builds and tests games. Keep project-specific instructions separate from universal studio methodology.
+- The hub is copy-first. No redundant generator forms or huge visible prompt blocks; copy full text with one action, reveal only if requested, and provide a ChatGPT link. Keep existing completion/trash state, browser-local custom projects and backups.
+- Art styles are derived from games named by the owner. Study actual reference footage, cite sources, and create short actionable prompts about geometry, silhouettes, textures, material response, shading, lighting, composition and motion. Do not prescribe a fixed color palette, duplicate distinctive assets, or impose the reference game's gameplay or UI layout. Choose colors separately for each new project. Label unverified reference briefs.
+- Never publish credentials, private project reports, local workspace backups, personally identifying details, or material lacking redistribution permission. Public GitHub resources must be appropriate for public release. For future paid products, preserve original work and licenses; do not set up payment or social accounts without separate authorization.
+- Verify commits and changed files. Be explicit about whether live deployment, browser behavior and Claude/Studio capabilities were tested.
