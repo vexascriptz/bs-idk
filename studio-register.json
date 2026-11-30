@@ -32,12 +32,12 @@
     },
     {
       "id": "pp-peak",
-      "title": "Review the PEAK benchmark",
+      "title": "Review the Playful Diorama 3D benchmark",
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Approve one original castle/ruler/terrain/prop benchmark and gameplay-scale composition using real before/after renders and critique. Review actual Studio output when import is authorized.",
-      "link": "peak.html",
+      "detail": "Review actual reference-matched renders, Studio output, UI and motion before expanding.",
+      "link": "playful-diorama.html",
       "owner": "You",
       "phase": "next",
       "dependsOn": [
@@ -81,15 +81,13 @@
       "id": "studio-styles",
       "title": "Build the game-reference art collection",
       "project": "Studio",
-      "status": "blocked",
+      "status": "open",
       "priority": "Ongoing",
-      "detail": "Waiting for the next game reference selected by the owner. Research actual screenshots and motion, write a concise style-only prompt, add it to Lookbook.",
+      "detail": "Playful Diorama 3D added to Lookbook; retain future reference expansion as ongoing.",
       "link": "lookbook.html",
       "owner": "ChatGPT",
       "phase": "now",
-      "dependsOn": [
-        "owner-style"
-      ]
+      "dependsOn": []
     },
     {
       "id": "studio-hub-verify",
@@ -203,12 +201,12 @@
       "id": "owner-style",
       "title": "Choose the next game to study for Lookbook",
       "owner": "You",
-      "phase": "now",
+      "phase": "done",
       "project": "Studio",
-      "detail": "Tell ChatGPT a game whose visual style you like. No need to create a palette, write a prompt or edit the hub.",
+      "detail": "Owner supplied a second visual reference and requested a detailed original combined art contract.",
       "link": "lookbook.html",
-      "status": "open",
-      "priority": "Next",
+      "status": "done",
+      "priority": "Completed",
       "action": "Browse styles"
     },
     {
@@ -217,14 +215,14 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Start a bounded, original PEAK-inspired reference-fidelity benchmark now in parallel with outstanding core tests; do not import/upload without permission or expand beyond one scene. Use actual game-scale before/after renders and Workshop's independent critics; critic invocation is not yet proven.",
-      "link": "pocket-provinces.html#prompt-pocket-03",
+      "detail": "Apply the Playful Diorama 3D art contract after current bounded task/checkpoint; one original game-scale scene, not a full overhaul.",
+      "link": "playful-diorama.html",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
         "owner-tools"
       ],
-      "action": "Stage 03"
+      "action": "Art contract"
     },
     {
       "id": "claude-ui",
@@ -643,9 +641,25 @@
         "owner-private-test"
       ],
       "link": "pocket-provinces.html#status-report"
+    },
+    {
+      "id": "style-playful-diorama-contract",
+      "title": "Create detailed Playful Diorama 3D art contract",
+      "project": "Studio",
+      "owner": "ChatGPT",
+      "phase": "done",
+      "status": "done",
+      "priority": "Completed",
+      "detail": "Original style-only analysis, modeling, materials, environment, animation, lighting, UI, performance and evidence gates; not an approved runtime benchmark.",
+      "link": "playful-diorama.html"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Playful Diorama 3D art direction",
+      "detail": "Added detailed original art contract to Lookbook and Pocket Provinces. Apply after current Claude task, preserve approved mechanics and verify one scene before scaling."
+    },
     {
       "date": "2026-11-30",
       "title": "Production milestone 01 — visual benchmark",

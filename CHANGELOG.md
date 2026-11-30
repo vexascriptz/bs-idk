@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Playful Diorama 3D
+- Added detailed original visual art contract, credited PEAK reference frames, copy/download controls and updated benchmark tasks.
+- Preserved all prior style entries, production prompts and evidence gates.
+
 ## 2026-11-30 — Start visual benchmark
 - Recorded reported live Studio capabilities and initial runtime checks; no further general setup needed.
 - Added copyable visual milestone, kept 30/33-check reconciliation, multi-client and persistence gates open. No asset upload/publication authorized.
