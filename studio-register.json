@@ -21,13 +21,14 @@
       "status": "open",
       "priority": "Next",
       "detail": "Run project prompt 01 after setup. Inspect the actual repository and approved rules; report discrepancies and establish a baseline.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-01",
       "owner": "Claude",
       "phase": "now",
       "dependsOn": [
         "owner-tools",
         "owner-handoff"
-      ]
+      ],
+      "action": "Stage 01"
     },
     {
       "id": "pp-peak",
@@ -64,13 +65,14 @@
       "status": "open",
       "priority": "After benchmark",
       "detail": "Demonstrate claim-to-development with the approved art and UI. Capture gameplay and report runtime evidence.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-06",
       "owner": "Claude",
       "phase": "next",
       "dependsOn": [
         "pp-peak",
         "pp-ui"
-      ]
+      ],
+      "action": "Stage 06"
     },
     {
       "id": "studio-styles",
@@ -161,7 +163,8 @@
       "detail": "Use the original full V9.1 archive if you have it. The website's portable edition is a smaller fallback. Preserve any working installation.",
       "link": "workshop.html",
       "status": "open",
-      "priority": "Next"
+      "priority": "Next",
+      "action": "Install skill"
     },
     {
       "id": "owner-tools",
@@ -170,12 +173,13 @@
       "phase": "now",
       "project": "Pocket Provinces",
       "detail": "Open Roblox Studio and Claude Code in the correct project. Run SETUP and the full package’s DOCTOR.cmd if available. Connect Studio MCP and Blender only as needed; share actual blockers.",
-      "link": "workshop.html",
+      "link": "workshop.html#setup-list",
       "status": "open",
       "priority": "Next",
       "dependsOn": [
         "owner-workshop"
-      ]
+      ],
+      "action": "Setup"
     },
     {
       "id": "owner-handoff",
@@ -184,12 +188,13 @@
       "phase": "now",
       "project": "Pocket Provinces",
       "detail": "Send the Workshop starter, full Fieldbook if Claude lacks it, then the first project prompt. Attach the original concept and current screenshots; keep the game-specific packet separate.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-01",
       "status": "open",
       "priority": "Next",
       "dependsOn": [
         "owner-tools"
-      ]
+      ],
+      "action": "First prompt"
     },
     {
       "id": "owner-style",
@@ -200,7 +205,8 @@
       "detail": "Tell ChatGPT a game whose visual style you like. No need to create a palette, write a prompt or edit the hub.",
       "link": "lookbook.html",
       "status": "open",
-      "priority": "Next"
+      "priority": "Next",
+      "action": "Browse styles"
     },
     {
       "id": "claude-art",
@@ -209,12 +215,13 @@
       "phase": "next",
       "project": "Pocket Provinces",
       "detail": "Use project stages 02–03: actual source references, one original asset/scene benchmark, comparable views and Studio screenshots. Do not mass-produce before approval.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-03",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
         "pp-intent"
-      ]
+      ],
+      "action": "Stage 03"
     },
     {
       "id": "claude-ui",
@@ -223,12 +230,13 @@
       "phase": "next",
       "project": "Pocket Provinces",
       "detail": "Use stages 04–05; fix camera and terrain composition, produce desktop/mobile mockups and implement only the agreed direction.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-04",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
         "pp-intent"
-      ]
+      ],
+      "action": "Stage 04"
     },
     {
       "id": "claude-expand",
@@ -237,12 +245,13 @@
       "phase": "next",
       "project": "Pocket Provinces",
       "detail": "Use stages 07–09 after the approved playable slice; reuse the proven kits, refine results, onboarding and progression.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-07",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
         "pp-slice"
-      ]
+      ],
+      "action": "Stage 07"
     },
     {
       "id": "claude-release",
@@ -251,12 +260,13 @@
       "phase": "next",
       "project": "Pocket Provinces",
       "detail": "Use stages 10–13: core fun, mobile, persistence, performance, fair storefront, real evidence and release blockers. Do not publish without approval.",
-      "link": "pocket-provinces.html",
+      "link": "pocket-provinces.html#prompt-pocket-10",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
         "claude-expand"
-      ]
+      ],
+      "action": "Stage 10"
     },
     {
       "id": "owner-release",
@@ -310,9 +320,25 @@
       "link": "index.html",
       "status": "done",
       "priority": "Completed"
+    },
+    {
+      "id": "hub-sidebar",
+      "title": "Simplify navigation and add Claude start sequence",
+      "owner": "ChatGPT",
+      "project": "Studio",
+      "status": "done",
+      "phase": "done",
+      "priority": "Completed",
+      "detail": "Sidebar, ready-task view, direct prompt links and copy-first onboarding source committed. Live browser validation remains open.",
+      "link": "index.html"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Simpler workspace navigation",
+      "detail": "Persistent sidebar with plain-English labels, a dedicated Claude start sequence, ready/blocked work separation and direct stage links."
+    },
     {
       "date": "2026-11-30",
       "title": "Action-first HQ",

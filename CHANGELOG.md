@@ -1,5 +1,11 @@
 # Broke Studios changelog
 
+## 2026-11-30 — App-style navigation and Claude start
+- Persistent sidebar with descriptive labels and mobile menu.
+- One-place Claude onboarding: installer, starter, three references, stage 01.
+- Ready tasks separated from prerequisite-dependent work. Direct stage links and preserved prompt progress.
+- Updated register, Dispatch and maintenance instructions. Browser testing remains open.
+
 ## 2026-11-30 — Action-first HQ
 - Added owner-specific current setup tasks, dependency-aware Claude milestones, ChatGPT work and future roadmap.
 - Simplified homepage to immediate actions, current project, quick-access tools and team work.

@@ -17,3 +17,6 @@ Site: separate navigable pages, concise descriptions, copy buttons and ChatGPT l
 
 ## Action-first roadmap rules
 For all new register tasks assign `owner` (You, Claude, ChatGPT, or Studio for shared future plans), `phase` (now, next, later, done), clear next action, project, link, and `dependsOn` stable task IDs where appropriate. Keep setup and approvals assigned to the owner, development to Claude, research/critique/hub to ChatGPT. Distinguish a blocked dependency from ready work. Do not mark the owner's tasks done without confirmation, or Claude tasks done without evidence. Keep HQ focused on the owner's immediate actions and put future ideas in the roadmap rather than crowding the homepage. Preserve accessible navigation and avoid manual creation forms.
+
+## Navigation and immediate Claude instructions
+Keep the sidebar visible on desktop with plain-language destinations (product names as secondary labels), mobile menu, and Overview focused on the next action. The initial Pocket Provinces sequence is install/verify Workshop, copy the Claude starter, attach the three references and copy stage 01. Keep the first steps copyable and concise. Do not send every stage simultaneously or mark them completed without evidence.
