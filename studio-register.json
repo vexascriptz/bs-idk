@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-11-30",
   "projects": [
     {
@@ -20,44 +20,71 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Compare the existing project and original vision. Claude must report actual findings.",
-      "link": "pocket-provinces.html"
+      "detail": "Run project prompt 01 after setup. Inspect the actual repository and approved rules; report discrepancies and establish a baseline.",
+      "link": "pocket-provinces.html",
+      "owner": "Claude",
+      "phase": "now",
+      "dependsOn": [
+        "owner-tools",
+        "owner-handoff"
+      ]
     },
     {
       "id": "pp-peak",
-      "title": "Approve the PEAK-style visual benchmark",
+      "title": "Review the PEAK benchmark",
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Original ruler, castle, terrain and materials at actual gameplay scale. Needs Claude/Studio evidence.",
-      "link": "peak.html"
+      "detail": "Send ChatGPT Claude’s actual ruler, castle, terrain and lighting screenshots for a visual critique. Approve only when the direction matches.",
+      "link": "peak.html",
+      "owner": "You",
+      "phase": "next",
+      "dependsOn": [
+        "claude-art"
+      ]
     },
     {
       "id": "pp-ui",
-      "title": "Approve redesigned board and interface",
+      "title": "Review the redesigned board and UI",
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Design-first UI and responsive screenshots; preserve approved mechanics.",
-      "link": "pocket-provinces.html"
+      "detail": "Share Claude’s desktop and mobile mockups and actual screenshots. Check readability and composition before approving.",
+      "link": "pocket-provinces.html",
+      "owner": "You",
+      "phase": "next",
+      "dependsOn": [
+        "claude-ui"
+      ]
     },
     {
       "id": "pp-slice",
-      "title": "Verify a playable vertical slice",
+      "title": "Prove the playable vertical slice",
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "After benchmark",
-      "detail": "Prove claim-to-development, feedback, controls and visual cohesion in Studio.",
-      "link": "pocket-provinces.html"
+      "detail": "Demonstrate claim-to-development with the approved art and UI. Capture gameplay and report runtime evidence.",
+      "link": "pocket-provinces.html",
+      "owner": "Claude",
+      "phase": "next",
+      "dependsOn": [
+        "pp-peak",
+        "pp-ui"
+      ]
     },
     {
       "id": "studio-styles",
       "title": "Build the game-reference art collection",
       "project": "Studio",
-      "status": "open",
+      "status": "blocked",
       "priority": "Ongoing",
-      "detail": "Study games the owner names; add concise style prompts and sourced reference images.",
-      "link": "lookbook.html"
+      "detail": "Waiting for the next game reference selected by the owner. Research actual screenshots and motion, write a concise style-only prompt, add it to Lookbook.",
+      "link": "lookbook.html",
+      "owner": "ChatGPT",
+      "phase": "now",
+      "dependsOn": [
+        "owner-style"
+      ]
     },
     {
       "id": "studio-hub-verify",
@@ -65,8 +92,10 @@
       "project": "Studio",
       "status": "open",
       "priority": "Next",
-      "detail": "Check navigation, downloads, copy actions, image loading and progress migration on the deployed site.",
-      "link": "index.html"
+      "detail": "Verify navigation, copy, downloads, reference images and local progress migration. Source checks are not full browser testing.",
+      "link": "index.html",
+      "owner": "ChatGPT",
+      "phase": "now"
     },
     {
       "id": "brand-resource",
@@ -74,8 +103,10 @@
       "project": "Future brand",
       "status": "later",
       "priority": "Deferred",
-      "detail": "Develop and test original guides, prompts and skills before monetization; verify licenses and account requirements.",
-      "link": "dispatch.html"
+      "detail": "After the production pipeline is proven, plan original free and optional premium resources. Audit licensing and quality first; handle account/payment requirements with appropriate adult involvement.",
+      "link": "dispatch.html",
+      "owner": "Studio",
+      "phase": "later"
     },
     {
       "id": "brand-community",
@@ -83,8 +114,10 @@
       "project": "Future brand",
       "status": "later",
       "priority": "Deferred",
-      "detail": "Future community and educational content; no account creation requested yet.",
-      "link": "dispatch.html"
+      "detail": "Plan Discord and TikTok educational/devlog content after the first polished game and resources are ready. No accounts have been created.",
+      "link": "dispatch.html",
+      "owner": "Studio",
+      "phase": "later"
     },
     {
       "id": "hub-pages",
@@ -93,7 +126,9 @@
       "status": "done",
       "priority": "Completed",
       "detail": "Source committed; deployment and browser verification tracked separately.",
-      "link": "index.html"
+      "link": "index.html",
+      "owner": "ChatGPT",
+      "phase": "done"
     },
     {
       "id": "hub-scout",
@@ -102,7 +137,9 @@
       "status": "done",
       "priority": "Completed",
       "detail": "Scout retains the full V9.1 methodology.",
-      "link": "scout.html"
+      "link": "scout.html",
+      "owner": "ChatGPT",
+      "phase": "done"
     },
     {
       "id": "hub-handoff",
@@ -111,10 +148,176 @@
       "status": "done",
       "priority": "Completed",
       "detail": "Dispatch, repository instructions and versioned research retained.",
-      "link": "dispatch.html"
+      "link": "dispatch.html",
+      "owner": "ChatGPT",
+      "phase": "done"
+    },
+    {
+      "id": "owner-workshop",
+      "title": "Install or update Workshop",
+      "owner": "You",
+      "phase": "now",
+      "project": "Studio",
+      "detail": "Use the original full V9.1 archive if you have it. The website's portable edition is a smaller fallback. Preserve any working installation.",
+      "link": "workshop.html",
+      "status": "open",
+      "priority": "Next"
+    },
+    {
+      "id": "owner-tools",
+      "title": "Open the project and verify Studio tools",
+      "owner": "You",
+      "phase": "now",
+      "project": "Pocket Provinces",
+      "detail": "Open Roblox Studio and Claude Code in the correct project. Run SETUP and the full package’s DOCTOR.cmd if available. Connect Studio MCP and Blender only as needed; share actual blockers.",
+      "link": "workshop.html",
+      "status": "open",
+      "priority": "Next",
+      "dependsOn": [
+        "owner-workshop"
+      ]
+    },
+    {
+      "id": "owner-handoff",
+      "title": "Give Claude the Pocket Provinces handoff",
+      "owner": "You",
+      "phase": "now",
+      "project": "Pocket Provinces",
+      "detail": "Send the Workshop starter, full Fieldbook if Claude lacks it, then the first project prompt. Attach the original concept and current screenshots; keep the game-specific packet separate.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "Next",
+      "dependsOn": [
+        "owner-tools"
+      ]
+    },
+    {
+      "id": "owner-style",
+      "title": "Choose the next game to study for Lookbook",
+      "owner": "You",
+      "phase": "now",
+      "project": "Studio",
+      "detail": "Tell ChatGPT a game whose visual style you like. No need to create a palette, write a prompt or edit the hub.",
+      "link": "lookbook.html",
+      "status": "open",
+      "priority": "Next"
+    },
+    {
+      "id": "claude-art",
+      "title": "Create a reference-matched art benchmark",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Use project stages 02–03: actual source references, one original asset/scene benchmark, comparable views and Studio screenshots. Do not mass-produce before approval.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "After prerequisites",
+      "dependsOn": [
+        "pp-intent"
+      ]
+    },
+    {
+      "id": "claude-ui",
+      "title": "Design the board and HUD before implementation",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Use stages 04–05; fix camera and terrain composition, produce desktop/mobile mockups and implement only the agreed direction.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "After prerequisites",
+      "dependsOn": [
+        "pp-intent"
+      ]
+    },
+    {
+      "id": "claude-expand",
+      "title": "Scale approved art, UI and gameplay",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Use stages 07–09 after the approved playable slice; reuse the proven kits, refine results, onboarding and progression.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "After prerequisites",
+      "dependsOn": [
+        "pp-slice"
+      ]
+    },
+    {
+      "id": "claude-release",
+      "title": "Run playtests and release checks",
+      "owner": "Claude",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Use stages 10–13: core fun, mobile, persistence, performance, fair storefront, real evidence and release blockers. Do not publish without approval.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "After prerequisites",
+      "dependsOn": [
+        "claude-expand"
+      ]
+    },
+    {
+      "id": "owner-release",
+      "title": "Review release readiness",
+      "owner": "You",
+      "phase": "next",
+      "project": "Pocket Provinces",
+      "detail": "Review actual playtest and visual evidence, approve only when major issues are resolved. Publishing and spending require separate authorization.",
+      "link": "pocket-provinces.html",
+      "status": "open",
+      "priority": "After prerequisites",
+      "dependsOn": [
+        "claude-release"
+      ]
+    },
+    {
+      "id": "studio-kit",
+      "title": "Turn the proven art and UI pipeline into reusable kits",
+      "owner": "ChatGPT",
+      "phase": "later",
+      "project": "Studio",
+      "detail": "Capture approved production recipes, evidence and reusable instructions after the vertical slice succeeds. Keep kits genre-independent.",
+      "link": "fieldbook.html",
+      "status": "later",
+      "priority": "Deferred",
+      "dependsOn": [
+        "pp-slice"
+      ]
+    },
+    {
+      "id": "studio-next-game",
+      "title": "Discover and select the next original game",
+      "owner": "Studio",
+      "phase": "later",
+      "project": "Studio",
+      "detail": "Use Scout and Claudette once the first production pipeline is working; prioritize feasible, distinctive concepts.",
+      "link": "scout.html",
+      "status": "later",
+      "priority": "Deferred",
+      "dependsOn": [
+        "studio-kit"
+      ]
+    },
+    {
+      "id": "hub-roadmap",
+      "title": "Reorganize HQ navigation and owner-specific roadmap",
+      "owner": "ChatGPT",
+      "phase": "done",
+      "project": "Studio",
+      "detail": "Implemented task ownership, dependency-aware next actions, grouped navigation and updated continuity. Live browser testing remains tracked separately.",
+      "link": "index.html",
+      "status": "done",
+      "priority": "Completed"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Action-first HQ",
+      "detail": "Added current owner setup checklist, Claude production milestones, ChatGPT research responsibilities, future roadmap and dependency-aware next actions."
+    },
     {
       "date": "2026-11-30",
       "title": "Studio hub reorganized",

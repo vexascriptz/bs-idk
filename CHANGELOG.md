@@ -1,5 +1,11 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Action-first HQ
+- Added owner-specific current setup tasks, dependency-aware Claude milestones, ChatGPT work and future roadmap.
+- Simplified homepage to immediate actions, current project, quick-access tools and team work.
+- Grouped navigation into primary pages and Library, with responsibility filters on To-do.
+- Preserved stable task IDs, completion history, prompt data and research. Updated Dispatch and AGENTS.
+
 ## 2026-11-30 — Named studio hub
 - Dedicated pages for Scout, Workshop, Fieldbook, Lookbook, Projects, To-do, and Dispatch; Claudette retains its established name.
 - Actual PEAK gameplay reference images linked with source credits; original Pocket Provinces concept and current build labeled separately.
