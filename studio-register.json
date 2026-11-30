@@ -163,9 +163,9 @@
       "owner": "You",
       "phase": "now",
       "project": "Studio",
-      "detail": "Download the full V9.1 archive from the conversation, extract, run INSTALL.cmd, restart Claude Code and confirm /broke-studios SETUP recognizes the skill. The website archive is portable fallback only.",
+      "detail": "Claude is currently working in the local project (owner report). Let the current run finish and save its work before installing or restarting. Then install the full Workshop V9.1 package and verify /broke-studios SETUP.",
       "link": "workshop.html",
-      "status": "open",
+      "status": "blocked",
       "priority": "Next",
       "action": "Install skill"
     },
@@ -442,6 +442,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Workshop installation deferred until Claude finishes",
+      "detail": "Owner reports an active Claude run. Do not interrupt or restart it for skill installation. Capture its final summary and checkpoint first; actual changes and test outcomes remain unknown."
+    },
     {
       "date": "2026-11-30",
       "title": "Workshop installation clarified",

@@ -53,3 +53,6 @@ Full project-specific plan: downloads/POCKET-PROVINCES-FOUNDATION.md. Preserve s
 
 ## Workshop installation checkpoint
 Full edition: extract Broke-Studios-V9.1-Skill.zip, run INSTALL.cmd in the extracted broke-studios folder, and restart Claude Code. It installs into ~/.claude/skills/broke-studios by default and adds critic agents while preserving existing agent files. In the local Claude Code project session, run /broke-studios SETUP. Confirm SKILL.md and the reference folders are accessible, and report diagnostics before starting the Foundation Sprint. The website ZIP is the smaller portable fallback, not the full helper/critic archive. Installation and actual tool capabilities remain unconfirmed.
+
+## Current session checkpoint
+The owner reports Claude is actively working. Do not interrupt the current run to install Workshop. After it finishes, capture the result and checkpoint, inspect any changes, install the full Workshop, restart Claude, verify SETUP and adapt the Foundation Sprint to the latest evidence. No current-run completion or new game results have been confirmed.

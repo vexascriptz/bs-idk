@@ -1,5 +1,8 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Active Claude session
+- Deferred Workshop installation until the current local Claude run finishes; no implementation results inferred.
+
 ## 2026-11-30 — Workshop installation clarification
 - Added full-edition install steps, official skill docs and next-step link. Preserved the distinction between the full archive and portable fallback. No local install or production task marked complete.
 
