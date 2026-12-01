@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "Accessible, competitive territory expansion in a connected miniature world. Formerly Pocket Provinces; same project and history. Priority: intuitive controls, reliable selection, organic map and readable attacks.",
-      "next": "Living kingdom update: fix camera and placement, prove visible battles, confirm elimination and economy rules, then home/shop/art."
+      "next": "Get current Claude checkpoint; continue P0 camera, placement and visible capture feedback. Confirm unresolved rules before implementing them."
     }
   ],
   "tasks": [
@@ -980,9 +980,29 @@
         "pp-core-reset-owner"
       ],
       "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-current-checkpoint",
+      "title": "Get Claude’s current Living Kingdom checkpoint",
+      "project": "RoTerritory",
+      "owner": "You",
+      "phase": "now",
+      "status": "open",
+      "priority": "Next",
+      "detail": "Copy checkpoint request from the project or Overview into the active Claude session. Bring back actual progress and evidence; no need to repeat setup or resend the full plan unless missing.",
+      "link": "pocket-provinces.html#living-kingdom",
+      "action": "Checkpoint request",
+      "dependsOn": [
+        "owner-handoff"
+      ]
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Resume from current Claude build",
+      "detail": "Prepared a concise checkpoint request for the ongoing Living Kingdom sprint. Obtain the actual local project/Studio status, test evidence, research traceability and blockers before revising the plan. Clear P0 fixes can continue; unresolved game rules still need approval. No new implementation or test results supplied."
+    },
     {
       "date": "2026-12-01",
       "title": "Continuity resumed — Living Kingdom checkpoint",
