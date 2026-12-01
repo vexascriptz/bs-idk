@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "Accessible, competitive territory expansion in a connected miniature world. Formerly Pocket Provinces; same project and history. Priority: intuitive controls, reliable selection, organic map and readable attacks.",
-      "next": "Get current Claude checkpoint; continue P0 camera, placement and visible capture feedback. Confirm unresolved rules before implementing them."
+      "next": "Send approved rules to Claude; verify current build, fix P0 camera/placement/feedback, implement main-castle elimination and prototype NPC markets/upgrades."
     }
   ],
   "tasks": [
@@ -766,7 +766,7 @@
       "owner": "Claude",
       "status": "open",
       "phase": "next",
-      "detail": "Uncut correct selection/pan/orbit/zoom, map/footprint checks, attack/defense response and fresh-player first minute. Include true two-client evidence and research traceability. No claims solely from screenshots.",
+      "detail": "Uncut correct selection/pan/orbit/zoom, map/footprint checks, attack/defense response and fresh-player first minute. Include true two-client evidence and research traceability. No claims solely from screenshots. Include approved capital elimination and full land transfer after implementation.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -774,7 +774,8 @@
         "pp-core-reset-input",
         "pp-core-reset-feedback",
         "pp-core-reset-map",
-        "rt-research-proof"
+        "rt-research-proof",
+        "rt-elimination"
       ]
     },
     {
@@ -860,10 +861,10 @@
       "title": "Confirm capital capture and elimination rules",
       "project": "RoTerritory",
       "owner": "You",
-      "status": "open",
-      "phase": "now",
-      "priority": "P0",
-      "detail": "Owner wants defeated player’s land acquired and removal from the current match. Recommended full remaining-land transfer on unique main-capital capture; confirm exact trigger/scope and spectate or lobby transition. Neutralization is not the requested default.",
+      "status": "done",
+      "phase": "done",
+      "priority": "Completed",
+      "detail": "Owner explicitly approved main-castle-only elimination and all remaining land transfer. Ordinary towers do not eliminate; defeat UI details and balancing remain provisional.",
       "dependsOn": [],
       "link": "pocket-provinces.html#living-kingdom"
     },
@@ -875,7 +876,7 @@
       "status": "open",
       "phase": "next",
       "priority": "Next",
-      "detail": "Atomic server-confirmed capture, transfer rule, one result/reward, spectator/lobby, concurrent capture/disconnect tests.",
+      "detail": "Implement approved unique main-castle capture with full remaining-land transfer and match-only elimination; ordinary towers excluded. Test duplicate resolution, concurrent capture, disconnect, reward and ownership consistency. Test snowballing; proposed lobby/spectate UX.",
       "dependsOn": [
         "rt-elimination-rules",
         "pp-core-reset-feedback"
@@ -887,10 +888,10 @@
       "title": "Confirm market and troop upgrade depth",
       "project": "RoTerritory",
       "owner": "You",
-      "status": "open",
-      "phase": "now",
-      "priority": "P0",
-      "detail": "Owner wants visible market visitors and troop equipment/armor upgrades. Confirm NPC market activity/passive gold versus actual player trading, and upgrade depth. Recommended simple in-match gold and upgrades, no paid power.",
+      "status": "done",
+      "phase": "done",
+      "priority": "Completed",
+      "detail": "Owner explicitly approved NPC merchants generating in-match gold (no player trading) and medium-depth Equipment, Armor and Training with visual changes. Exact levels, rates and effects remain provisional.",
       "dependsOn": [],
       "link": "pocket-provinces.html#living-kingdom"
     },
@@ -917,7 +918,7 @@
       "status": "open",
       "phase": "next",
       "priority": "Next",
-      "detail": "Implement only approved rules, plain costs/effects and physical visual feedback; in-match not paid competitive advantage.",
+      "detail": "Implement approved NPC gold markets and finite Equipment, Armor, Training upgrade prototype with clear costs/effects and visible changes. No player trading or paid power; test rates, ownership transfer, affordability, duplicate requests and match reset. Values provisional.",
       "dependsOn": [
         "rt-economy-rules",
         "pp-core-reset-prototype"
@@ -989,7 +990,7 @@
       "phase": "now",
       "status": "open",
       "priority": "Next",
-      "detail": "Copy checkpoint request from the project or Overview into the active Claude session. Bring back actual progress and evidence; no need to repeat setup or resend the full plan unless missing.",
+      "detail": "Copy approved rules into the active Claude session; request latest project/Studio evidence before implementation and skip already verified work. Bring back actual results; no repeat setup.",
       "link": "pocket-provinces.html#living-kingdom",
       "action": "Checkpoint request",
       "dependsOn": [
@@ -998,6 +999,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Living Kingdom gameplay rules approved",
+      "detail": "Owner approved unique main-castle capture eliminating a player from the match and transferring all remaining land to the captor; NPC markets generating in-match gold, without player trading; medium-depth equipment, armor and training upgrades with visible changes. Exact prices, rates, levels, effects and post-elimination UI are provisional and require playtesting. Preserve all prior systems and data. No new implementation or test result supplied."
+    },
     {
       "date": "2026-12-01",
       "title": "Reconciled original Living Kingdom playtest",
