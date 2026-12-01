@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Current Claude checkpoint
+- Added a short continuation request to Overview and the project page, preserving the full handoff and all previous prompt IDs.
+- Added an open owner task for retrieving actual implementation evidence; no production task marked complete.
+
 ## 2026-12-01 — Continuity resumed
 - Recovered the existing studio state in a new conversation; retained all 72 tasks, stable project/prompt IDs, current Living Kingdom plan and full Fieldbook.
 - No new implementation, test result, approval or task completion inferred. Continue from Claude's latest evidence.
