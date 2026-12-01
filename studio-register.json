@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Core experience reset: intuitive controls, clear attacks, organic map, visible armies; owner playtest before visual expansion."
+      "next": "P0 correct click targeting and camera navigation; rebuild organic map, direct gameplay and HUD."
     }
   ],
   "tasks": [
@@ -724,12 +724,12 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Use new core reset contract; one branch, troop commitment, clear reserve, contextual controls and faster neutral expansion experiment; document rule changes.",
+      "detail": "Rebuild direct contextual control flow, plain labels, primary troops/reserve and immediate feedback. Input/camera fix is prerequisite to accepting the prototype.",
       "project": "Pocket Provinces",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
-        "owner-tools"
+        "pp-core-reset-input"
       ]
     },
     {
@@ -752,12 +752,12 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Irregular connected provinces with valid adjacency and fair spawns; keep useful meshes; plain labels and verified effects, defer unnecessary systems.",
+      "detail": "Replace visible rectangular disconnected grid and default grass with organic connected map silhouette, valid adjacency, natural shoreline, fair spawn and purposeful framing; test seeds and phone view.",
       "project": "Pocket Provinces",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
-        "pp-core-reset-prototype"
+        "pp-core-reset-input"
       ]
     },
     {
@@ -766,11 +766,12 @@
       "owner": "Claude",
       "status": "open",
       "phase": "next",
-      "detail": "Uncut first minute and two-client attack/defense evidence, real desktop/phone, automated regressions and fresh-player test with consent. Record actual timings and failures.",
+      "detail": "Verify real click accuracy and camera navigation, first minute without coaching, threat/response, two-client sync and desktop/phone usability; no claim of acceptance based solely on offline tests.",
       "project": "Pocket Provinces",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
+        "pp-core-reset-input",
         "pp-core-reset-feedback",
         "pp-core-reset-map"
       ]
@@ -781,16 +782,35 @@
       "owner": "You",
       "status": "open",
       "phase": "next",
-      "detail": "Test without coaching; must understand expansion, attack, defense, land loss and objective. Approve only when enjoyable and readable.",
+      "detail": "Play without coaching. Require correct plot selection, free map navigation, understandable controls and threats, organic map, and genuinely enjoyable expansion/attack loop.",
       "project": "Pocket Provinces",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
         "pp-core-reset-playtest"
       ]
+    },
+    {
+      "id": "pp-core-reset-input",
+      "title": "Fix selection accuracy and camera controls",
+      "project": "Pocket Provinces",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "priority": "P0",
+      "detail": "Reproduce reported wrong-plot clicks; instrument pointer/inset/ray/territory mapping. Test edges, UI interception, drag/tap, desktop/mobile, zoom and pan. Add drag/pinch navigation, recenter/focus and zero unintended actions. Record proof.",
+      "dependsOn": [
+        "owner-tools"
+      ],
+      "link": "pocket-provinces.html#core-reset"
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Screenshot-based core UX rejection",
+      "detail": "Owner supplied actual gameplay screenshot and second rejection: rectangular grid, vast empty grass, five confusing global actions, unlabeled leaderboard values, technical province labels and cluttered match HUD. Owner reports wrong plot selected and camera only zooms, cannot move. Treat input selection and camera navigation as P0; reproduce rather than assume cause. Rebuild player-facing experience with organic contiguous map, direct contextual controls, immediate threats, readable troop/ownership info, visible army feedback, clear onboarding; preserve tested backend/models. Current screenshot confirms layout issues; click and pan behavior reported, not independently tested. New requirements added to core-reset contract; no implementation or approval claimed."
+    },
     {
       "date": "2026-11-30",
       "title": "Owner playtest rejects core UX — redesign priority",

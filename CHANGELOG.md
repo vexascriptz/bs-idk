@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Screenshot-based UX requirements
+- Prioritized click accuracy and camera navigation, organic map and complete player-facing redesign.
+- Revised copyable core reset contract and acceptance criteria; preserved previous work and evidence.
+
 ## 2026-11-30 — Core experience reset
 - Recorded owner playtest rejection and shifted priorities to intuitive controls, threat feedback, organic map and visible armies.
 - Added full copyable redesign brief and explicit owner acceptance gate; preserved prior art and testing history.
