@@ -863,7 +863,7 @@
       "status": "open",
       "phase": "now",
       "priority": "P0",
-      "detail": "Choose full remaining-land transfer vs neutralization or another fair rule; distinguish capital from ordinary towers. Confirm eliminated player spectates or returns to lobby, not experience kick.",
+      "detail": "Owner wants defeated player’s land acquired and removal from the current match. Recommended full remaining-land transfer on unique main-capital capture; confirm exact trigger/scope and spectate or lobby transition. Neutralization is not the requested default.",
       "dependsOn": [],
       "link": "pocket-provinces.html#living-kingdom"
     },
@@ -890,7 +890,7 @@
       "status": "open",
       "phase": "now",
       "priority": "P0",
-      "detail": "Choose market passive gold vs in-match trade and upgrade categories/scope; recommended simple in-match gold and upgrades, no paid power.",
+      "detail": "Owner wants visible market visitors and troop equipment/armor upgrades. Confirm NPC market activity/passive gold versus actual player trading, and upgrade depth. Recommended simple in-match gold and upgrades, no paid power.",
       "dependsOn": [],
       "link": "pocket-provinces.html#living-kingdom"
     },
@@ -974,7 +974,7 @@
       "status": "open",
       "phase": "next",
       "priority": "Next",
-      "detail": "Compare all visible props to original style contract at actual camera scale; correct textures, silhouettes, scale, lighting, ground contact and coastline. One proof scene before batch.",
+      "detail": "Compare all visible props to original style contract at actual camera scale; correct textures, silhouettes, scale, lighting, ground contact and coastline. One proof scene before batch. Restored prior screenshots: smooth castles, glossy trees, high-frequency farm/roof textures, repeated stalls, angular multicolor terrain and apparent coastal placement issues. Test one shared style scene, not isolated meshes.",
       "dependsOn": [
         "pp-core-reset-map",
         "pp-core-reset-owner"
@@ -998,6 +998,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Reconciled original Living Kingdom playtest",
+      "detail": "Owner restored the original playtest wording and three prior screenshots; not a new build. The owner explicitly wants land acquired on elimination and the defeated player removed from that match. Default proposal: transfer all remaining land on main-capital capture, return to lobby/spectate; confirm whether ordinary towers also trigger elimination and exact transfer scope. Market visitor versus actual player trading and upgrade depth remain unresolved. Screenshots show inconsistent farm/roof textures, smooth castles against angular multicolor terrain, repeated stalls, and apparent coastal placement issues; root causes unverified. Apply retained V9 menu-board, reference-fidelity and V9.1 evidence gates to all related work. No new implementation or test completion."
+    },
     {
       "date": "2026-12-01",
       "title": "Resume from current Claude build",
