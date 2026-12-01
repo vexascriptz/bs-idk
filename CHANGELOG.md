@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Original Living Kingdom feedback reconciled
+- Restored exact land-transfer/elimination intent and refined art diagnosis; kept unresolved trigger, scope and economy choices open.
+- Updated existing handoff, copy text, project page, register and Dispatch without adding duplicate tasks or claiming new progress.
+
 ## 2026-12-01 — Current Claude checkpoint
 - Added a short continuation request to Overview and the project page, preserving the full handoff and all previous prompt IDs.
 - Added an open owner task for retrieving actual implementation evidence; no production task marked complete.
