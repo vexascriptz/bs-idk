@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Continuity resumed
+- Recovered the existing studio state in a new conversation; retained all 72 tasks, stable project/prompt IDs, current Living Kingdom plan and full Fieldbook.
+- No new implementation, test result, approval or task completion inferred. Continue from Claude's latest evidence.
+
 ## 2026-12-01 — Living Kingdom direction
 - Recorded owner playtest feedback, specified exact 3D camera gestures, placement validation, visible threat/defense and capital elimination decision.
 - Added living inhabitants, market/upgrades decision, home/lobby, transparent AI names, menu-board cosmetics and art cohesion tasks; retained research proof gates.
