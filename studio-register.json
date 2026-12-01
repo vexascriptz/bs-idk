@@ -9,8 +9,8 @@
       "page": "pocket-provinces.html",
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
-      "description": "Accessible, competitive territory expansion in a connected miniature world. Formerly Pocket Provinces; same project and history. Priority: intuitive controls, reliable selection, organic map and readable attacks.",
-      "next": "Send approved rules to Claude; verify current build, fix P0 camera/placement/feedback, implement main-castle elimination and prototype NPC markets/upgrades."
+      "description": "Competitive territory expansion × tower-defense-inspired kingdom development in an original connected miniature world. Formerly Pocket Provinces; same project and history.",
+      "next": "Send gameplay sprint to Claude; prove selection, placement, expansion and a useful automatic defense building, then approved elimination and market/upgrades."
     }
   ],
   "tasks": [
@@ -724,7 +724,7 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Rebuild direct contextual control flow, plain labels, primary troops/reserve and immediate feedback. Input/camera fix is prerequisite to accepting the prototype.",
+      "detail": "Rebuild direct contextual control flow, plain labels, primary troops/reserve and immediate feedback. Input/camera fix is prerequisite to accepting the prototype. Integrate tower-defense-inspired contextual development and an initial meaningful automatic local defensive game effect; exact building roles are provisional. No separate wave mode assumed.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -918,7 +918,7 @@
       "status": "open",
       "phase": "next",
       "priority": "Next",
-      "detail": "Implement approved NPC gold markets and finite Equipment, Armor, Training upgrade prototype with clear costs/effects and visible changes. No player trading or paid power; test rates, ownership transfer, affordability, duplicate requests and match reset. Values provisional.",
+      "detail": "Implement approved NPC gold markets and finite Equipment, Armor, Training upgrade prototype with clear costs/effects and visible changes. No player trading or paid power; test rates, ownership transfer, affordability, duplicate requests and match reset. Values provisional. Compare expansion versus building/defense investment; prototype a small useful catalog with actual effects, no redundant roles.",
       "dependsOn": [
         "rt-economy-rules",
         "pp-core-reset-prototype"
@@ -990,15 +990,33 @@
       "phase": "now",
       "status": "open",
       "priority": "Next",
-      "detail": "Copy approved rules into the active Claude session; request latest project/Studio evidence before implementation and skip already verified work. Bring back actual results; no repeat setup.",
+      "detail": "Copy gameplay sprint into the active Claude session; inspect latest local build, skip verified work and bring back actual implementation/test evidence.",
       "link": "pocket-provinces.html#living-kingdom",
       "action": "Checkpoint request",
       "dependsOn": [
         "owner-handoff"
       ]
+    },
+    {
+      "id": "rt-hybrid-brief",
+      "title": "Prepare territory strategy × tower defense gameplay sprint",
+      "project": "RoTerritory",
+      "owner": "ChatGPT",
+      "status": "done",
+      "phase": "done",
+      "priority": "Completed",
+      "detail": "Owner requests a combined Territorial.io-style territory strategy and tower-defense identity. Prepared a working continuation contract: contextual expansion, meaningful development and automatic local game defenses, visible events, approved capital elimination, NPC gold markets and visible medium-depth progression. Proposed building roles/coverage and numeric balancing remain provisional; no separate wave mode assumed. Preserve the existing game and all earlier requirements. No implementation or runtime evidence supplied.",
+      "link": "pocket-provinces.html#living-kingdom",
+      "action": "Gameplay sprint",
+      "dependsOn": []
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Territory strategy × tower defense direction",
+      "detail": "Owner requests a combined Territorial.io-style territory strategy and tower-defense identity. Prepared a working continuation contract: contextual expansion, meaningful development and automatic local game defenses, visible events, approved capital elimination, NPC gold markets and visible medium-depth progression. Proposed building roles/coverage and numeric balancing remain provisional; no separate wave mode assumed. Preserve the existing game and all earlier requirements. No implementation or runtime evidence supplied."
+    },
     {
       "date": "2026-12-01",
       "title": "Living Kingdom gameplay rules approved",
