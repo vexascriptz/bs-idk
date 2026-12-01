@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Territory strategy × tower defense sprint
+- Added the full implementation contract, contextual building/defense prototype direction and evidence gates; kept approved game rules and all prior research.
+- Updated project, HQ copy action, existing tasks and Dispatch; no new runtime results claimed.
+
 ## 2026-12-01 — Living Kingdom gameplay rules approved
 - Owner selected main-castle-only elimination with all remaining land transfer, NPC gold markets and medium-depth equipment/armor/training with visible upgrades.
 - Closed the two owner rule-confirmation tasks, retained implementation/testing tasks and added a copyable continuation addendum. Exact balancing and final UI remain provisional.
