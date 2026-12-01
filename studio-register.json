@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "Approve specific model directory, verify private playtest and inspect integrated benchmark."
+      "next": "Core experience reset: intuitive controls, clear attacks, organic map, visible armies; owner playtest before visual expansion."
     }
   ],
   "tasks": [
@@ -20,7 +20,7 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Current code baseline reconciled: 96 tests before edits. Approved specification remains missing; recover rules without inventing mechanics. Do not block functional testing on full art specification.",
+      "detail": "Reconcile old rules with owner-requested core redesign. Preserve rules and data where possible, explicitly document proposed changes and acceptance gates; do not invent final approved mechanics.",
       "link": "pocket-provinces.html#prompt-pocket-01",
       "owner": "Claude",
       "phase": "now",
@@ -73,7 +73,8 @@
         "pp-ui",
         "pp-core-multi",
         "pp-core-save",
-        "pp-core-balance"
+        "pp-core-balance",
+        "pp-core-reset-owner"
       ],
       "action": "Stage 06"
     },
@@ -213,14 +214,14 @@
       "id": "claude-art",
       "title": "Create a reference-matched art benchmark",
       "owner": "Claude",
-      "phase": "now",
+      "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Claude reports benchmark branch commit 93411b2 with 112 passing tests and clean type check; main unchanged at that checkpoint. HUD/phone layout and server-confirmed development-rise motion implemented; Studio video captured and inspected. Motion too small at default zoom; neon claim/capture effects dominate. Final-quality Blender rendering was stopped by owner to prioritize playtesting; four critics and full visual acceptance still pending. Three models (castle, village house, cosmetic ruler) exported; initial white procedural materials and squashed village scale diagnosed and corrected by re-export. Owner approved these three uploads and reports publishing the experience; Claude reports ten script checksums match current repo and asset scope granted. All three upload attempts failed because export directory is not approved for the current place. No successful uploads or new-model integration reported. Owner must approve only the specific export directory in Studio. Verify experience privacy, successful moderated import, colors, scale, pivots, collisions, ownership and actual playtest before accepting. No blanket permission or additional publication inferred.",
+      "detail": "Pause further full-scale asset production pending owner approval of redesigned core; retain promising castle and original model exports, previous art contract and evidence.",
       "link": "playful-diorama.html",
-      "status": "active",
+      "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
-        "owner-tools"
+        "pp-core-reset-owner"
       ],
       "action": "Art contract"
     },
@@ -230,13 +231,12 @@
       "owner": "Claude",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Design final board and HUD with responsive mockups after test-blocking clipping is fixed.",
+      "detail": "Final visual UI pass only after intuitive core prototype accepted; basic interaction/UI redesign is covered by core reset.",
       "link": "pocket-provinces.html#prompt-pocket-04",
       "status": "open",
       "priority": "After prerequisites",
       "dependsOn": [
-        "pp-core-hud",
-        "pp-intent"
+        "pp-core-reset-owner"
       ],
       "action": "Stage 04"
     },
@@ -508,9 +508,9 @@
       "status": "open",
       "project": "Pocket Provinces",
       "priority": "Next",
-      "detail": "Claude plans isolated 6-second claim trial in Studio; default remains 3 seconds. Compare actual player pacing and first meaningful decisions; no permanent balance changes authorized.",
+      "detail": "Old six-second trial no longer primary direction after owner feedback that claiming feels slow. Test faster neutral expansion against baseline, attack response and reserve balance in new core; no final timing claimed.",
       "dependsOn": [
-        "pp-core-multi"
+        "pp-core-reset-prototype"
       ],
       "link": "pocket-provinces.html#status-report",
       "action": "Project status"
@@ -685,12 +685,13 @@
       "owner": "Claude",
       "status": "open",
       "phase": "next",
-      "detail": "Run four Workshop critics on actual renders/gameplay. Fix unreadable development motion, excessive neon effects and disconnected old terrain. Do not mark full scene accepted before evidence.",
+      "detail": "Independent art/motion critique after core approval. Preserve prior render evidence; no premature visual acceptance.",
       "project": "Pocket Provinces",
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": [
-        "pp-model-import"
+        "pp-model-import",
+        "pp-core-reset-owner"
       ]
     },
     {
@@ -704,9 +705,97 @@
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": []
+    },
+    {
+      "id": "pp-core-reset-brief",
+      "title": "Record owner playtest and core redesign direction",
+      "owner": "ChatGPT",
+      "status": "done",
+      "phase": "done",
+      "detail": "Owner's direct playtest rejected current core UX: unnoticed territory loss, unclear Contest/Defend controls, slow claiming, confusing building terminology, poor orientation and non-organic map. Wants Territorial.io-like directness and visible marching stylized armies. Castle preview described as promising, not full art acceptance. New priority: bounded core experience reset, with proposed troop commitment controls, automatic reserve defense, immediate clear alerts, faster expansion trial, organic connected map and contextual onboarding. Reference: https://territorial.io/wiki/gameplay. Preserve server authority, tests, original models and prior branch; no public release, monetization or destructive migration. Proposed mechanics are not implemented/approved as final; owner playtest gate supersedes cosmetic milestone. No actual new model upload success or complete multiplayer/persistence evidence inferred.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": []
+    },
+    {
+      "id": "pp-core-reset-prototype",
+      "title": "Prototype intuitive territory expansion and attack controls",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "Use new core reset contract; one branch, troop commitment, clear reserve, contextual controls and faster neutral expansion experiment; document rule changes.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": [
+        "owner-tools"
+      ]
+    },
+    {
+      "id": "pp-core-reset-feedback",
+      "title": "Make attacks, territory changes and moving armies readable",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "Server-confirmed alerts, attacked border, progress, focus target, capture/loss confirmation, lightweight original army visuals; sound-off and phone checks.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": [
+        "pp-core-reset-prototype"
+      ]
+    },
+    {
+      "id": "pp-core-reset-map",
+      "title": "Create organic connected map and simplify building UX",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "Irregular connected provinces with valid adjacency and fair spawns; keep useful meshes; plain labels and verified effects, defer unnecessary systems.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": [
+        "pp-core-reset-prototype"
+      ]
+    },
+    {
+      "id": "pp-core-reset-playtest",
+      "title": "Verify intuitive first minute and complete combat loop",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "detail": "Uncut first minute and two-client attack/defense evidence, real desktop/phone, automated regressions and fresh-player test with consent. Record actual timings and failures.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": [
+        "pp-core-reset-feedback",
+        "pp-core-reset-map"
+      ]
+    },
+    {
+      "id": "pp-core-reset-owner",
+      "title": "Approve redesigned core by playing it",
+      "owner": "You",
+      "status": "open",
+      "phase": "next",
+      "detail": "Test without coaching; must understand expansion, attack, defense, land loss and objective. Approve only when enjoyable and readable.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#core-reset",
+      "dependsOn": [
+        "pp-core-reset-playtest"
+      ]
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Owner playtest rejects core UX — redesign priority",
+      "detail": "Owner's direct playtest rejected current core UX: unnoticed territory loss, unclear Contest/Defend controls, slow claiming, confusing building terminology, poor orientation and non-organic map. Wants Territorial.io-like directness and visible marching stylized armies. Castle preview described as promising, not full art acceptance. New priority: bounded core experience reset, with proposed troop commitment controls, automatic reserve defense, immediate clear alerts, faster expansion trial, organic connected map and contextual onboarding. Reference: https://territorial.io/wiki/gameplay. Preserve server authority, tests, original models and prior branch; no public release, monetization or destructive migration. Proposed mechanics are not implemented/approved as final; owner playtest gate supersedes cosmetic milestone. No actual new model upload success or complete multiplayer/persistence evidence inferred."
+    },
     {
       "date": "2026-11-30",
       "title": "Benchmark asset import gate",

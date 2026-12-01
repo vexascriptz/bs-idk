@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Core experience reset
+- Recorded owner playtest rejection and shifted priorities to intuitive controls, threat feedback, organic map and visible armies.
+- Added full copyable redesign brief and explicit owner acceptance gate; preserved prior art and testing history.
+
 ## 2026-11-30 — Benchmark import blocked
 - Recorded reported branch checkpoint, video capture, export fixes and three failed uploads.
 - Added specific directory approval, private visibility verification, import and critique tasks. No successful asset integration inferred.
