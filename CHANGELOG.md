@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Living Kingdom gameplay rules approved
+- Owner selected main-castle-only elimination with all remaining land transfer, NPC gold markets and medium-depth equipment/armor/training with visible upgrades.
+- Closed the two owner rule-confirmation tasks, retained implementation/testing tasks and added a copyable continuation addendum. Exact balancing and final UI remain provisional.
+
 ## 2026-12-01 — Original Living Kingdom feedback reconciled
 - Restored exact land-transfer/elimination intent and refined art diagnosis; kept unresolved trigger, scope and economy choices open.
 - Updated existing handoff, copy text, project page, register and Dispatch without adding duplicate tasks or claiming new progress.
