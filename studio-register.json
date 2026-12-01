@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "First polished visual benchmark; finish outstanding Studio checks alongside it."
+      "next": "Approve specific model directory, verify private playtest and inspect integrated benchmark."
     }
   ],
   "tasks": [
@@ -36,7 +36,7 @@
       "project": "Pocket Provinces",
       "status": "open",
       "priority": "Next",
-      "detail": "Review actual reference-matched renders, Studio output, UI and motion before expanding.",
+      "detail": "Review actual integrated new models and game-scale screenshots after authorized import. Final render stopped; critics not run; terrain remains old and neon effects/readability need correction.",
       "link": "playful-diorama.html",
       "owner": "You",
       "phase": "next",
@@ -215,9 +215,9 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Apply the Playful Diorama 3D art contract after current bounded task/checkpoint; one original game-scale scene, not a full overhaul.",
+      "detail": "Claude reports benchmark branch commit 93411b2 with 112 passing tests and clean type check; main unchanged at that checkpoint. HUD/phone layout and server-confirmed development-rise motion implemented; Studio video captured and inspected. Motion too small at default zoom; neon claim/capture effects dominate. Final-quality Blender rendering was stopped by owner to prioritize playtesting; four critics and full visual acceptance still pending. Three models (castle, village house, cosmetic ruler) exported; initial white procedural materials and squashed village scale diagnosed and corrected by re-export. Owner approved these three uploads and reports publishing the experience; Claude reports ten script checksums match current repo and asset scope granted. All three upload attempts failed because export directory is not approved for the current place. No successful uploads or new-model integration reported. Owner must approve only the specific export directory in Studio. Verify experience privacy, successful moderated import, colors, scale, pivots, collisions, ownership and actual playtest before accepting. No blanket permission or additional publication inferred.",
       "link": "playful-diorama.html",
-      "status": "open",
+      "status": "active",
       "priority": "After prerequisites",
       "dependsOn": [
         "owner-tools"
@@ -340,7 +340,7 @@
       "owner": "Claude",
       "phase": "now",
       "project": "Pocket Provinces",
-      "detail": "Claude reports desktop and phone device simulator checks performed visually. Exact clipping/readability acceptance screenshots and sound diagnosis not supplied; collect a concise evidence report before final visual approval.",
+      "detail": "Benchmark branch reportedly includes desktop/phone HUD changes; Studio checks reported earlier. Obtain actual screenshots and acceptance results; sound root cause still unconfirmed.",
       "dependsOn": [
         "owner-tools"
       ],
@@ -370,7 +370,7 @@
       "owner": "You",
       "phase": "next",
       "project": "Pocket Provinces",
-      "detail": "Separate approval is still required for creating/publishing a private test experience and API access. No publication yet.",
+      "detail": "Owner reports publishing experience; privacy and isolated DataStore test settings not confirmed. Verify private access and test isolation before using live persistence.",
       "dependsOn": [],
       "status": "open",
       "priority": "After prerequisites",
@@ -547,7 +547,7 @@
       "status": "done",
       "priority": "Completed",
       "project": "Studio",
-      "detail": "Initial live capability inventory reported: Studio control/inspection, script sync, runtime checks, device simulator and timed screenshots tested. Video capture, asset import/upload, profiler and critics remain unverified; separate production checks apply.",
+      "detail": "Studio video capture and FFmpeg contact sheet now reported tested. Asset upload blocked by directory approval; independent critics remain unverified.",
       "link": "workshop.html",
       "dependsOn": [
         "owner-tools"
@@ -652,9 +652,66 @@
       "priority": "Completed",
       "detail": "Original style-only analysis, modeling, materials, environment, animation, lighting, UI, performance and evidence gates; not an approved runtime benchmark.",
       "link": "playful-diorama.html"
+    },
+    {
+      "id": "owner-model-folder",
+      "title": "Approve the three-model export directory",
+      "owner": "You",
+      "status": "open",
+      "phase": "now",
+      "detail": "In the published place's MCP permissions approve only the specified export directory; use Claude's local instructions. Do not grant broad filesystem access.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#status-report",
+      "dependsOn": []
+    },
+    {
+      "id": "pp-model-import",
+      "title": "Import and verify three approved benchmark meshes",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "After directory approval, upload only castle, village and ruler; check moderation, real color/scale/pivots, anchoring and collision. Verify integration with current place, no additional uploads assumed.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#status-report",
+      "dependsOn": [
+        "owner-model-folder"
+      ]
+    },
+    {
+      "id": "pp-visual-review",
+      "title": "Complete runtime visual critique and motion refinement",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "detail": "Run four Workshop critics on actual renders/gameplay. Fix unreadable development motion, excessive neon effects and disconnected old terrain. Do not mark full scene accepted before evidence.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#status-report",
+      "dependsOn": [
+        "pp-model-import"
+      ]
+    },
+    {
+      "id": "owner-test-visibility",
+      "title": "Verify published test experience is private",
+      "owner": "You",
+      "status": "open",
+      "phase": "now",
+      "detail": "Owner reports publishing a place; verify access settings and avoid public release before quality approval.",
+      "project": "Pocket Provinces",
+      "priority": "Next",
+      "link": "pocket-provinces.html#status-report",
+      "dependsOn": []
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Benchmark asset import gate",
+      "detail": "Claude reports benchmark branch commit 93411b2 with 112 passing tests and clean type check; main unchanged at that checkpoint. HUD/phone layout and server-confirmed development-rise motion implemented; Studio video captured and inspected. Motion too small at default zoom; neon claim/capture effects dominate. Final-quality Blender rendering was stopped by owner to prioritize playtesting; four critics and full visual acceptance still pending. Three models (castle, village house, cosmetic ruler) exported; initial white procedural materials and squashed village scale diagnosed and corrected by re-export. Owner approved these three uploads and reports publishing the experience; Claude reports ten script checksums match current repo and asset scope granted. All three upload attempts failed because export directory is not approved for the current place. No successful uploads or new-model integration reported. Owner must approve only the specific export directory in Studio. Verify experience privacy, successful moderated import, colors, scale, pivots, collisions, ownership and actual playtest before accepting. No blanket permission or additional publication inferred."
+    },
     {
       "date": "2026-11-30",
       "title": "Playful Diorama 3D art direction",

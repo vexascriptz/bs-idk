@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — Benchmark import blocked
+- Recorded reported branch checkpoint, video capture, export fixes and three failed uploads.
+- Added specific directory approval, private visibility verification, import and critique tasks. No successful asset integration inferred.
+
 ## 2026-11-30 — Playful Diorama 3D
 - Added detailed original visual art contract, credited PEAK reference frames, copy/download controls and updated benchmark tasks.
 - Preserved all prior style entries, production prompts and evidence gates.
