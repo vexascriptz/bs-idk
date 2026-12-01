@@ -10,7 +10,7 @@
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
       "description": "Accessible, competitive territory expansion in a connected miniature world. Formerly Pocket Provinces; same project and history. Priority: intuitive controls, reliable selection, organic map and readable attacks.",
-      "next": "Core redesign and research-to-implementation audit; verify player comprehension before art expansion."
+      "next": "Living kingdom update: fix camera and placement, prove visible battles, confirm elimination and economy rules, then home/shop/art."
     }
   ],
   "tasks": [
@@ -738,7 +738,7 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Server-confirmed alerts, attacked border, progress, focus target, capture/loss confirmation, lightweight original army visuals; sound-off and phone checks.",
+      "detail": "Visible marching groups, subtle persistent red threat marker and named attacker, contextual defense window and clear capture/loss outcomes, server-confirmed state and two-client evidence.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -752,7 +752,7 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Replace visible rectangular disconnected grid and default grass with organic connected map silhouette, valid adjacency, natural shoreline, fair spawn and purposeful framing; test seeds and phone view.",
+      "detail": "Connected terrain visible in screenshot but placement and shoreline/ownership artifacts remain. Test actual footprint containment, ground contact, capital ID, water/border/overlap rejection and deterministic seed checks. Do not mark done.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -766,7 +766,7 @@
       "owner": "Claude",
       "status": "open",
       "phase": "next",
-      "detail": "Verify real click accuracy and camera navigation, first minute without coaching, threat/response, two-client sync and desktop/phone usability; no claim of acceptance based solely on offline tests.",
+      "detail": "Uncut correct selection/pan/orbit/zoom, map/footprint checks, attack/defense response and fresh-player first minute. Include true two-client evidence and research traceability. No claims solely from screenshots.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -783,7 +783,7 @@
       "owner": "You",
       "status": "open",
       "phase": "next",
-      "detail": "Play without coaching. Require correct plot selection, free map navigation, understandable controls and threats, organic map, and genuinely enjoyable expansion/attack loop.",
+      "detail": "Approve actual playable core: correct selection and free 3D camera; organic map and valid building placement; understandable capture/defense and alerts; casual-player comprehension and enjoyment.",
       "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
@@ -799,7 +799,7 @@
       "status": "open",
       "phase": "now",
       "priority": "P0",
-      "detail": "Reproduce reported wrong-plot clicks; instrument pointer/inset/ray/territory mapping. Test edges, UI interception, drag/tap, desktop/mobile, zoom and pan. Add drag/pinch navigation, recenter/focus and zero unintended actions. Record proof.",
+      "detail": "Owner specifies right drag orbit/look, left drag pan, wheel zoom; preserve short click selection. Distinguish gesture vs selection and UI; bounds, focus/recenter, mobile parity and uncut evidence.",
       "dependsOn": [
         "owner-tools"
       ],
@@ -835,16 +835,159 @@
       "owner": "Claude",
       "status": "open",
       "phase": "now",
-      "detail": "Read exact Fieldbook sections and produce traceability matrix with design decision, implementation path, evidence and pass/fail/blocked; verify P0 input and comprehension. No unsupported claims.",
+      "detail": "Map each new feature to exact V9 menu-board, V9 art fidelity and V9.1 evidence principles before implementation; actual proof, not generic citation. Ask owner on consequential uncertain decisions.",
       "project": "RoTerritory",
       "priority": "P0",
       "link": "pocket-provinces.html#research-audit",
       "dependsOn": [
         "owner-tools"
       ]
+    },
+    {
+      "id": "rt-living-brief",
+      "title": "Record living kingdom playtest and detailed handoff",
+      "project": "RoTerritory",
+      "owner": "ChatGPT",
+      "status": "done",
+      "phase": "done",
+      "priority": "Completed",
+      "detail": "Owner's second visual playtest shows a connected map and more detailed castles, but inconsistent terrain/ownership surfaces and mixed asset styles. Owner reports ill-fitting/cropped buildings, apparent stray castle, weak cosmetic shop, no home/lobby, insufficient visible events. New requirements: right drag orbit, left drag pan, wheel zoom (click vs drag safe); footprint-safe map placement; visible attacks and defend opportunity with subtle persistent alert; stylized animated inhabitants; capital-capture elimination proposal; in-match troop upgrades and markets subject to rule approval; home/lobby and results; varied fictional bot names with AI disclosure; V9 menu-board shop with coherent cosmetic themes. Require actual research traceability and focused owner questions before major decisions. Screenshots are owner evidence, not independent verification; no new implementation or test results claimed.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-elimination-rules",
+      "title": "Confirm capital capture and elimination rules",
+      "project": "RoTerritory",
+      "owner": "You",
+      "status": "open",
+      "phase": "now",
+      "priority": "P0",
+      "detail": "Choose full remaining-land transfer vs neutralization or another fair rule; distinguish capital from ordinary towers. Confirm eliminated player spectates or returns to lobby, not experience kick.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-elimination",
+      "title": "Implement and test approved capital elimination",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Atomic server-confirmed capture, transfer rule, one result/reward, spectator/lobby, concurrent capture/disconnect tests.",
+      "dependsOn": [
+        "rt-elimination-rules",
+        "pp-core-reset-feedback"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-economy-rules",
+      "title": "Confirm market and troop upgrade depth",
+      "project": "RoTerritory",
+      "owner": "You",
+      "status": "open",
+      "phase": "now",
+      "priority": "P0",
+      "detail": "Choose market passive gold vs in-match trade and upgrade categories/scope; recommended simple in-match gold and upgrades, no paid power.",
+      "dependsOn": [],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-living-inhabitants",
+      "title": "Create readable animated kingdom inhabitants",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "One shared original kit: farming, market visits, village life and battle movement; pooled client visual groups, distance limits and real performance test.",
+      "dependsOn": [
+        "pp-core-reset-map",
+        "pp-core-reset-feedback"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-economy-prototype",
+      "title": "Prototype market and troop upgrades",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Implement only approved rules, plain costs/effects and physical visual feedback; in-match not paid competitive advantage.",
+      "dependsOn": [
+        "rt-economy-rules",
+        "pp-core-reset-prototype"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-home-lobby",
+      "title": "Design and implement home, lobby and match transitions",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Play first, cosmetics/settings/help secondary; queue status, cancel, results, spectate/replay/return. Learn-by-doing, no instant unexplained action; fictional bot names with clear AI disclosure.",
+      "dependsOn": [
+        "pp-core-reset-input"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-shop-design",
+      "title": "Redesign theme-based cosmetic shop using V9 menu-board UX",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Choice inventory, two actual-asset mockups, clear category groups/themes, preview/equip/ownership/cost, free choices, no spending activation; owner selects design before broad production.",
+      "dependsOn": [
+        "rt-home-lobby"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-shop-owner",
+      "title": "Review home and cosmetic shop mockups",
+      "project": "RoTerritory",
+      "owner": "You",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Choose actual layout and theme direction; verify discoverability and cosmetic value before implementation.",
+      "dependsOn": [
+        "rt-shop-design"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
+    },
+    {
+      "id": "rt-cohesion-audit",
+      "title": "Audit asset cohesion and produce one matching scene",
+      "project": "RoTerritory",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "next",
+      "priority": "Next",
+      "detail": "Compare all visible props to original style contract at actual camera scale; correct textures, silhouettes, scale, lighting, ground contact and coastline. One proof scene before batch.",
+      "dependsOn": [
+        "pp-core-reset-map",
+        "pp-core-reset-owner"
+      ],
+      "link": "pocket-provinces.html#living-kingdom"
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Living kingdom direction and owner playtest 2",
+      "detail": "Owner's second visual playtest shows a connected map and more detailed castles, but inconsistent terrain/ownership surfaces and mixed asset styles. Owner reports ill-fitting/cropped buildings, apparent stray castle, weak cosmetic shop, no home/lobby, insufficient visible events. New requirements: right drag orbit, left drag pan, wheel zoom (click vs drag safe); footprint-safe map placement; visible attacks and defend opportunity with subtle persistent alert; stylized animated inhabitants; capital-capture elimination proposal; in-match troop upgrades and markets subject to rule approval; home/lobby and results; varied fictional bot names with AI disclosure; V9 menu-board shop with coherent cosmetic themes. Require actual research traceability and focused owner questions before major decisions. Screenshots are owner evidence, not independent verification; no new implementation or test results claimed."
+    },
     {
       "date": "2026-11-30",
       "title": "RoTerritory rename and research proof gate",

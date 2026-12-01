@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-12-01 — Living Kingdom direction
+- Recorded owner playtest feedback, specified exact 3D camera gestures, placement validation, visible threat/defense and capital elimination decision.
+- Added living inhabitants, market/upgrades decision, home/lobby, transparent AI names, menu-board cosmetics and art cohesion tasks; retained research proof gates.
+
 ## 2026-11-30 — RoTerritory rename and evidence gate
 - Renamed current game display name to RoTerritory; preserved old IDs, archived history, route and data compatibility.
 - Added research traceability contract and owner-approved direction reference requirements. No runtime changes claimed.

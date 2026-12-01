@@ -22,3 +22,5 @@ For all new register tasks assign `owner` (You, Claude, ChatGPT, or Studio for s
 Keep the sidebar visible on desktop with plain-language destinations (product names as secondary labels), mobile menu, and Overview focused on the next action. The initial Pocket Provinces sequence is install/verify Workshop, copy the Claude starter, attach the three references and copy stage 01. Keep the first steps copyable and concise. Do not send every stage simultaneously or mark them completed without evidence.
 
 Current game name: RoTerritory (formerly Pocket Provinces). Preserve `pocket` identifiers and historical URLs. Require a research-to-implementation evidence matrix for the current core reset; no claim of research application from tool setup alone. Separate public-safe hub information from private community planning.
+
+When owner playtest feedback matches existing research, explicitly apply the relevant Fieldbook principle to the design and evidence gate. Ask focused questions on consequential unresolved gameplay/art/UX decisions; proceed on clear fixes. Do not infer completion from requests or screenshots alone.
