@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "projects": [
     {
       "id": "pocket",
@@ -983,6 +983,11 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "Continuity resumed — Living Kingdom checkpoint",
+      "detail": "New studio session resumed from the canonical hub after the previous conversation reached its context limit. RoTerritory remains the same project (pocket); Living Kingdom handoff and research audit remain current. No new game implementation, playtest, approval or research findings were supplied. Existing tasks, statuses, dependencies, prompt IDs and retained research remain unchanged. Next: obtain Claude's current checkpoint/evidence, prioritize camera and footprint correctness and visible attack feedback, then confirm unresolved elimination/economy decisions before implementation."
+    },
     {
       "date": "2026-12-01",
       "title": "Living kingdom direction and owner playtest 2",
