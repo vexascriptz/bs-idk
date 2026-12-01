@@ -1,5 +1,9 @@
 # Broke Studios changelog
 
+## 2026-11-30 — RoTerritory rename and evidence gate
+- Renamed current game display name to RoTerritory; preserved old IDs, archived history, route and data compatibility.
+- Added research traceability contract and owner-approved direction reference requirements. No runtime changes claimed.
+
 ## 2026-11-30 — Screenshot-based UX requirements
 - Prioritized click accuracy and camera navigation, organic map and complete player-facing redesign.
 - Revised copyable core reset contract and acceptance criteria; preserved previous work and evidence.

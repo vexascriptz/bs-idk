@@ -4,20 +4,20 @@
   "projects": [
     {
       "id": "pocket",
-      "name": "Pocket Provinces",
+      "name": "RoTerritory",
       "status": "In development",
       "page": "pocket-provinces.html",
       "image": "assets/concept-target.jpg",
       "imageLabel": "Original concept mockup — not gameplay",
-      "description": "A competitive living miniature kingdom. Current priority: reference-matched art, readable board composition and UI redesign.",
-      "next": "P0 correct click targeting and camera navigation; rebuild organic map, direct gameplay and HUD."
+      "description": "Accessible, competitive territory expansion in a connected miniature world. Formerly Pocket Provinces; same project and history. Priority: intuitive controls, reliable selection, organic map and readable attacks.",
+      "next": "Core redesign and research-to-implementation audit; verify player comprehension before art expansion."
     }
   ],
   "tasks": [
     {
       "id": "pp-intent",
-      "title": "Recover and verify Pocket Provinces' approved rules",
-      "project": "Pocket Provinces",
+      "title": "Recover and verify RoTerritory' approved rules",
+      "project": "RoTerritory",
       "status": "open",
       "priority": "Next",
       "detail": "Reconcile old rules with owner-requested core redesign. Preserve rules and data where possible, explicitly document proposed changes and acceptance gates; do not invent final approved mechanics.",
@@ -33,7 +33,7 @@
     {
       "id": "pp-peak",
       "title": "Review the Playful Diorama 3D benchmark",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "status": "open",
       "priority": "Next",
       "detail": "Review actual integrated new models and game-scale screenshots after authorized import. Final render stopped; critics not run; terrain remains old and neon effects/readability need correction.",
@@ -47,7 +47,7 @@
     {
       "id": "pp-ui",
       "title": "Review the redesigned board and UI",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "status": "open",
       "priority": "Next",
       "detail": "Share Claude’s desktop and mobile mockups and actual screenshots. Check readability and composition before approving.",
@@ -61,7 +61,7 @@
     {
       "id": "pp-slice",
       "title": "Prove the playable vertical slice",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "status": "open",
       "priority": "After benchmark",
       "detail": "Prove approved art, UI and gameplay with multiplayer and persistence evidence; report unresolved blockers before expansion.",
@@ -173,7 +173,7 @@
       "title": "Open latest rebuilt place and reconnect Studio",
       "owner": "You",
       "phase": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Owner confirms /mcp and capability commands were run. Claude reports live official Studio control, checksum-verified script push and visual desktop/phone device simulation.",
       "link": "pocket-provinces.html#status-report",
       "status": "done",
@@ -188,7 +188,7 @@
       "title": "Send Claude the updated foundation handoff",
       "owner": "You",
       "phase": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Claude received the foundation sprint and completed a first code pass; runtime verification remains open.",
       "link": "pocket-provinces.html#prompt-pocket-core",
       "status": "done",
@@ -215,7 +215,7 @@
       "title": "Create a reference-matched art benchmark",
       "owner": "Claude",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Pause further full-scale asset production pending owner approval of redesigned core; retain promising castle and original model exports, previous art contract and evidence.",
       "link": "playful-diorama.html",
       "status": "open",
@@ -230,7 +230,7 @@
       "title": "Design the board and HUD before implementation",
       "owner": "Claude",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Final visual UI pass only after intuitive core prototype accepted; basic interaction/UI redesign is covered by core reset.",
       "link": "pocket-provinces.html#prompt-pocket-04",
       "status": "open",
@@ -245,7 +245,7 @@
       "title": "Scale approved art, UI and gameplay",
       "owner": "Claude",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Use stages 07–09 after the approved playable slice; reuse the proven kits, refine results, onboarding and progression.",
       "link": "pocket-provinces.html#prompt-pocket-07",
       "status": "open",
@@ -260,7 +260,7 @@
       "title": "Run playtests and release checks",
       "owner": "Claude",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Use stages 10–13: core fun, mobile, persistence, performance, fair storefront, real evidence and release blockers. Do not publish without approval.",
       "link": "pocket-provinces.html#prompt-pocket-10",
       "status": "open",
@@ -275,7 +275,7 @@
       "title": "Review release readiness",
       "owner": "You",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Review actual playtest and visual evidence, approve only when major issues are resolved. Publishing and spending require separate authorization.",
       "link": "pocket-provinces.html",
       "status": "open",
@@ -339,7 +339,7 @@
       "title": "Fix test-blocking HUD and invalid development requests",
       "owner": "Claude",
       "phase": "now",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Benchmark branch reportedly includes desktop/phone HUD changes; Studio checks reported earlier. Obtain actual screenshots and acceptance results; sound root cause still unconfirmed.",
       "dependsOn": [
         "owner-tools"
@@ -354,7 +354,7 @@
       "title": "Run real Studio multi-client tests",
       "owner": "Claude",
       "phase": "now",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Studio now connected; no two-client result supplied. Run two-client test if not already verified; obtain seat/action/phase/reward/leave evidence.",
       "dependsOn": [
         "owner-tools"
@@ -369,7 +369,7 @@
       "title": "Approve a separate private persistence test if needed",
       "owner": "You",
       "phase": "next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Owner reports publishing experience; privacy and isolated DataStore test settings not confirmed. Verify private access and test isolation before using live persistence.",
       "dependsOn": [],
       "status": "open",
@@ -382,7 +382,7 @@
       "title": "Verify safe profile persistence and session locking",
       "owner": "Claude",
       "phase": "now",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "112 offline tests and 30 Studio checks reported. Earlier plan listed 33 fake-store checks: reconcile planned versus executed and passed/skipped cases, then confirm actual lock acceptance. Live DataStore still separate.",
       "dependsOn": [
         "owner-tools"
@@ -397,7 +397,7 @@
       "title": "Compare match pacing and win-threshold experiments",
       "owner": "Claude",
       "phase": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Claude reports 30 seeds per row, 8 configurations. Default 8-player neutral exhaustion 58s, 0/30 threshold wins, mean unspent treasury 2606; 6s claim trial 86s, 0/30 wins. No default changes; human playtesting still needed.",
       "dependsOn": [
         "pp-core-multi"
@@ -412,7 +412,7 @@
       "title": "Consider optional Robux cosmetics after release readiness",
       "owner": "Studio",
       "phase": "later",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Defer paid commerce until core, art and playtest evidence are sound. No purchase setup or spending without separate approval.",
       "dependsOn": [
         "claude-release"
@@ -428,7 +428,7 @@
       "owner": "ChatGPT",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Reviewed supplied report and recorded revised plan; no game tests independently verified.",
       "link": "pocket-provinces.html#status-report"
@@ -439,7 +439,7 @@
       "owner": "Claude",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Reported code fix and regression tests: VILLAGE, FARM, MARKET, WATCHTOWER allowed; existing CAPITAL upgrades remain valid; BRIDGE purpose undecided.",
       "dependsOn": [],
@@ -452,7 +452,7 @@
       "owner": "Claude",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Reported three read retries, no-save guard and shutdown saving. Not verified in a live DataStore.",
       "dependsOn": [],
@@ -465,7 +465,7 @@
       "owner": "Claude",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Reported UIScale/root sizing correction; 39-file type check clean. Runtime and phone usability not yet verified.",
       "dependsOn": [],
@@ -478,7 +478,7 @@
       "owner": "You",
       "phase": "now",
       "status": "open",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "detail": "Ask Claude whether a real two-client test is still needed. If yes, launch Test > Clients and Servers > 2 and keep windows open.",
       "dependsOn": [
@@ -493,7 +493,7 @@
       "owner": "You",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Claude reports six local commits for earlier fixes and session-lock implementation underway/completed in code. Session-lock commit remains pending runtime tests.",
       "dependsOn": [],
@@ -506,7 +506,7 @@
       "owner": "Claude",
       "phase": "next",
       "status": "open",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "detail": "Old six-second trial no longer primary direction after owner feedback that claiming feels slow. Test faster neutral expansion against baseline, attack response and reserve balance in new core; no final timing claimed.",
       "dependsOn": [
@@ -584,7 +584,7 @@
       "phase": "done",
       "status": "done",
       "priority": "Completed",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Claude reports a 22-finding brief and reusable studio note saved locally. Research summary received; full source documents have not been provided or independently checked. Tracker metrics fluctuate, several interviews unavailable.",
       "link": "pocket-provinces.html#competitive-research",
       "dependsOn": []
@@ -596,7 +596,7 @@
       "phase": "next",
       "status": "open",
       "priority": "Next",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "detail": "Obtain actual two Markdown files from Claude; verify claims and convert validated reusable lessons into Fieldbook/Lookbook. Do not invent complete research from the summary.",
       "link": "pocket-provinces.html#competitive-research",
       "dependsOn": []
@@ -607,7 +607,7 @@
       "owner": "Claude",
       "phase": "done",
       "status": "done",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Completed",
       "detail": "Reported 112 passing tests total, including 15 new offline lock tests. UpdateAsync, 3-minute expiry, 60-second renewal, stale-write rejection, failed-load protection and leave handling. Not committed or Studio-verified.",
       "dependsOn": [],
@@ -619,7 +619,7 @@
       "owner": "Claude",
       "phase": "next",
       "status": "open",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "detail": "Reconcile 30 reported Studio checks versus 33 planned and confirm fake-store pass results before checkpointing lock work. No commit for the lock reported.",
       "dependsOn": [
@@ -633,7 +633,7 @@
       "owner": "Claude",
       "phase": "next",
       "status": "open",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "detail": "Separate private experience and API access require owner approval. Fake-store checks do not prove live service behavior.",
       "dependsOn": [
@@ -660,7 +660,7 @@
       "status": "open",
       "phase": "now",
       "detail": "In the published place's MCP permissions approve only the specified export directory; use Claude's local instructions. Do not grant broad filesystem access.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": []
@@ -672,7 +672,7 @@
       "status": "open",
       "phase": "now",
       "detail": "After directory approval, upload only castle, village and ruler; check moderation, real color/scale/pivots, anchoring and collision. Verify integration with current place, no additional uploads assumed.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": [
@@ -686,7 +686,7 @@
       "status": "open",
       "phase": "next",
       "detail": "Independent art/motion critique after core approval. Preserve prior render evidence; no premature visual acceptance.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": [
@@ -701,7 +701,7 @@
       "status": "open",
       "phase": "now",
       "detail": "Owner reports publishing a place; verify access settings and avoid public release before quality approval.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#status-report",
       "dependsOn": []
@@ -713,7 +713,7 @@
       "status": "done",
       "phase": "done",
       "detail": "Owner's direct playtest rejected current core UX: unnoticed territory loss, unclear Contest/Defend controls, slow claiming, confusing building terminology, poor orientation and non-organic map. Wants Territorial.io-like directness and visible marching stylized armies. Castle preview described as promising, not full art acceptance. New priority: bounded core experience reset, with proposed troop commitment controls, automatic reserve defense, immediate clear alerts, faster expansion trial, organic connected map and contextual onboarding. Reference: https://territorial.io/wiki/gameplay. Preserve server authority, tests, original models and prior branch; no public release, monetization or destructive migration. Proposed mechanics are not implemented/approved as final; owner playtest gate supersedes cosmetic milestone. No actual new model upload success or complete multiplayer/persistence evidence inferred.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": []
@@ -725,7 +725,7 @@
       "status": "open",
       "phase": "now",
       "detail": "Rebuild direct contextual control flow, plain labels, primary troops/reserve and immediate feedback. Input/camera fix is prerequisite to accepting the prototype.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
@@ -739,7 +739,7 @@
       "status": "open",
       "phase": "now",
       "detail": "Server-confirmed alerts, attacked border, progress, focus target, capture/loss confirmation, lightweight original army visuals; sound-off and phone checks.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
@@ -753,7 +753,7 @@
       "status": "open",
       "phase": "now",
       "detail": "Replace visible rectangular disconnected grid and default grass with organic connected map silhouette, valid adjacency, natural shoreline, fair spawn and purposeful framing; test seeds and phone view.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
@@ -767,13 +767,14 @@
       "status": "open",
       "phase": "next",
       "detail": "Verify real click accuracy and camera navigation, first minute without coaching, threat/response, two-client sync and desktop/phone usability; no claim of acceptance based solely on offline tests.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
         "pp-core-reset-input",
         "pp-core-reset-feedback",
-        "pp-core-reset-map"
+        "pp-core-reset-map",
+        "rt-research-proof"
       ]
     },
     {
@@ -783,7 +784,7 @@
       "status": "open",
       "phase": "next",
       "detail": "Play without coaching. Require correct plot selection, free map navigation, understandable controls and threats, organic map, and genuinely enjoyable expansion/attack loop.",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "priority": "Next",
       "link": "pocket-provinces.html#core-reset",
       "dependsOn": [
@@ -793,7 +794,7 @@
     {
       "id": "pp-core-reset-input",
       "title": "Fix selection accuracy and camera controls",
-      "project": "Pocket Provinces",
+      "project": "RoTerritory",
       "owner": "Claude",
       "status": "open",
       "phase": "now",
@@ -803,9 +804,52 @@
         "owner-tools"
       ],
       "link": "pocket-provinces.html#core-reset"
+    },
+    {
+      "id": "rt-rename-hub",
+      "title": "Rename game to RoTerritory in studio hub",
+      "owner": "ChatGPT",
+      "status": "done",
+      "phase": "done",
+      "detail": "Player-facing project name changed; stable project IDs, previous page route and archived history retained.",
+      "project": "RoTerritory",
+      "priority": "Completed",
+      "link": "pocket-provinces.html#research-audit",
+      "dependsOn": []
+    },
+    {
+      "id": "rt-rename-game",
+      "title": "Update player-facing game branding",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "Rename visible title, splash/menu strings and metadata draft to RoTerritory. Keep code paths, save keys and IDs stable; Roblox account/publish changes require separate permission.",
+      "project": "RoTerritory",
+      "priority": "P0",
+      "link": "pocket-provinces.html#research-audit",
+      "dependsOn": []
+    },
+    {
+      "id": "rt-research-proof",
+      "title": "Audit research application against playable evidence",
+      "owner": "Claude",
+      "status": "open",
+      "phase": "now",
+      "detail": "Read exact Fieldbook sections and produce traceability matrix with design decision, implementation path, evidence and pass/fail/blocked; verify P0 input and comprehension. No unsupported claims.",
+      "project": "RoTerritory",
+      "priority": "P0",
+      "link": "pocket-provinces.html#research-audit",
+      "dependsOn": [
+        "owner-tools"
+      ]
     }
   ],
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "RoTerritory rename and research proof gate",
+      "detail": "Owner renamed Pocket Provinces to RoTerritory (same project, stable ID and data/history). Approved direction reference is a connected irregular map with clear ownership, small moving army feedback and minimal contextual UI; conceptual mockup, not runtime evidence or a fixed 2D mandate. Owner doubts retained research is being applied; added research-to-implementation traceability and actual gameplay proof gates. Prior screenshot-based UX rejection remains. Current game code, Roblox title and publication have not been changed by ChatGPT. Name availability not fully verified."
+    },
     {
       "date": "2026-11-30",
       "title": "Screenshot-based core UX rejection",
